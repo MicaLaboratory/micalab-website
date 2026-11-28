@@ -4,13 +4,14 @@
 <title>mica lab: People</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/theme.css?v=13">
+<link rel="stylesheet" href="/css/theme.css?v=15">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
 <script src="/nav.js"></script>
 <script src="/footer.js"></script>
+<script src="/people/people.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,37 +24,132 @@
     <div class="wrap">
       <h1 class="sr-only">People</h1>
       <div class="people" data-preview="team">
-        <div>
-          <a href="https://people.uwe.ac.uk/Person/TomMitchell"><div class="disc"><img src="/images/profiles/tom.jpg" alt="Portrait of Tom Mitchell"></div></a>
+        <!-- Hover, tap or tab to a portrait to open that person's drawer (people.js).
+             Each person's drawer content is in .pbio: optional bio paragraphs, then
+             links. Icons come from the link address (LinkedIn, Scholar, GitHub, YouTube,
+             UWE, mailto:, otherwise a globe); the link text is the label.
+             e.g. <p>Bio…</p> <ul class="plinks"><li><a href="…">Website</a></li></ul>
+             An optional <p class="prole"> first gives the drawer a fuller role line than the card. -->
+        <div id="tom-mitchell">
+          <a class="pbtn" href="/people/#tom-mitchell"><div class="disc"><img src="/images/profiles/tom.jpg" alt="Portrait of Tom Mitchell"></div></a>
           <b>Tom Mitchell</b><span>Professor of Audio and<br>Music Interaction</span>
+          <div class="pbio" hidden>
+            <p>Tom Mitchell (he/him) is Professor of Audio and Music Interaction at UWE Bristol, where he leads the mica lab, part of the Creative Technologies Laboratory. His research explores interactive technologies for new and accessible forms of creative expression, and as a UKRI Future Leaders Fellow he leads <a href="/projects/outside-in/">Outside Interactions</a>.</p>
+            <p>Tom co-created MiMU Gloves with Imogen Heap, technology for making music through movement and gesture. He is a Co-Investigator on The Bridge Studios and a resident at Watershed's Pervasive Media Studio.</p>
+            <ul class="plinks">
+              <li><a href="https://people.uwe.ac.uk/Person/TomMitchell">UWE profile</a></li>
+              <li><a href="https://www.teamaxe.co.uk/">Website</a></li>
+              <li><a href="https://www.linkedin.com/in/thomas-mitchell-72172013/">LinkedIn</a></li>
+              <li><a href="https://bsky.app/profile/teamaxe.bsky.social">Bluesky</a></li>
+              <li><a href="https://github.com/tommymitch">GitHub</a></li>
+              <li><a href="https://www.youtube.com/teamaxe">YouTube</a></li>
+              <li><a href="mailto:tom.mitchell@uwe.ac.uk">Email</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://www.linkedin.com/in/david-ademuyiwa-1b8763188/"><div class="disc"><img src="/images/profiles/david.jpg" alt="Portrait of David Ademuyiwa"></div></a>
+        <div id="david-ademuyiwa">
+          <a class="pbtn" href="/people/#david-ademuyiwa"><div class="disc"><img src="/images/profiles/david.jpg" alt="Portrait of David Ademuyiwa"></div></a>
           <b>David Ademuyiwa</b><span>PhD Student<br>2025 –</span>
+          <div class="pbio" hidden>
+            <p class="prole">PhD Student since 2025 · Associate Lecturer at UWE Bristol</p>
+            <p>David Ademuyiwa (he/him) is a PhD researcher in the mica lab, exploring AI for wearable music interfaces. His research looks at how machine learning can sense gesture, touch and the materials a hand is interacting with, and turn those movements into expressive musical control.</p>
+            <p>Before joining the lab, David completed an MSc in Artificial Intelligence at Loughborough University and a BSc in Computer Science. His earlier research includes machine translation and sentiment analysis for low-resource African languages, and adversarial testing of vision systems for autonomous vehicles.</p>
+            <ul class="plinks">
+              <li><a href="https://davidademuyiwa.github.io/">Website</a></li>
+              <li><a href="https://www.linkedin.com/in/david-ademuyiwa-1b8763188/">LinkedIn</a></li>
+              <li><a href="https://scholar.google.com/citations?user=QNB67EcAAAAJ&amp;hl=en">Google Scholar</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://www.linkedin.com/in/jasmine-butt-9590b377/?originalSubdomain=uk"><div class="disc"><img src="/images/profiles/jas.jpeg" alt="Portrait of Jasmine Butt"></div></a>
-          <b>Jasmine Butt</b><span>PhD Student<br>2022 –</span>
+        <div id="jasmine-butt">
+          <a class="pbtn" href="/people/#jasmine-butt"><div class="disc"><img src="/images/profiles/jas.jpeg" alt="Portrait of Jasmine Butt"></div></a>
+          <b>Jasmine Butt</b><span>PhD Student<br>2023 –</span>
+          <div class="pbio" hidden>
+            <p class="prole">PhD Student since 2023 · Lecturer at UWE Bristol</p>
+            <p>Jasmine Butt (she/her) is a musician, synth builder and audiovisual artist, and a PhD researcher in the mica lab and the <a href="https://www.uwe.ac.uk/research/centres-and-groups/csrc/research-themes/expressive-computer-interaction">Expressive Computer Interaction (ECI)</a> group. Her research on designing subversive musical instruments explores optical sound on 16mm film: turning the moving image into sound, and developing tools that extend optical sound both in software and in the darkroom.</p>
+            <p>Before her PhD, Jasmine built modular synthesisers and valve amplifiers for Bristol makers including Bugbrand, worked on Studio Meineck's Music Memory Box and Bristol Braille Technology's Canute e-reader, and ran DIY electronics workshops. She co-founded Bristol Communal Modular at Bristol Hackspace, and makes music with the band Jabu and the Young Echo collective.</p>
+            <ul class="plinks">
+              <li><a href="https://www.linkedin.com/in/jasmine-butt-9590b377/">LinkedIn</a></li>
+              <li><a href="https://www.watershed.co.uk/studio/residents/jasmine-butt">Pervasive Media Studio profile</a></li>
+              <li><a href="https://www.discogs.com/artist/2908441-Jabu-3">Jabu on Discogs</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://people.uwe.ac.uk/person/lukechild"><div class="disc"><img src="/images/profiles/luke.jpeg" alt="Portrait of Luke Child"></div></a>
+        <div id="luke-child">
+          <a class="pbtn" href="/people/#luke-child"><div class="disc"><img src="/images/profiles/luke.jpeg" alt="Portrait of Luke Child"></div></a>
           <b>Luke Child</b><span>PhD Student<br>2022 –</span>
+          <div class="pbio" hidden>
+            <p class="prole">PhD Student since 2022 · Associate Lecturer at UWE Bristol</p>
+            <p>Luke Child (he/him) is a creative technologist, designer and educator with a passion for game audio and accessibility, and a PhD researcher in the mica lab. Working with blind and low-vision gamers, he is developing an accessible auditory navigation toolkit for open-world video games.</p>
+            <p>Originally from the West Midlands, Luke came to Bristol to study music technology and stayed on for research. He teaches audio programming, interactive audio and sound design at UWE, and makes music with several bands.</p>
+            <ul class="plinks">
+              <li><a href="https://people.uwe.ac.uk/person/lukechild">UWE profile</a></li>
+              <li><a href="https://citesandsounds.com/">Website</a></li>
+              <li><a href="https://www.linkedin.com/in/citesandsounds/">LinkedIn</a></li>
+              <li><a href="https://bsky.app/profile/citesandsounds.com">Bluesky</a></li>
+              <li><a href="https://www.youtube.com/@CitesAndSounds">YouTube</a></li>
+              <li><a href="https://www.instagram.com/citesandsounds/">Instagram</a></li>
+              <li><a href="mailto:luke.child@uwe.ac.uk">Email</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://www.linkedin.com/in/jingwei-liu-0492a0267/"><div class="disc"><img src="/images/profiles/jingwei.jpg" alt="Portrait of Jingwei Liu"></div></a>
+        <div id="jingwei-liu">
+          <a class="pbtn" href="/people/#jingwei-liu"><div class="disc"><img src="/images/profiles/jingwei.jpg" alt="Portrait of Jingwei Liu"></div></a>
           <b>Jingwei Liu</b><span>Research Fellow in<br>Algorithmic Sensing for Music</span>
+          <div class="pbio" hidden>
+            <p>Jingwei Liu (she/her) is a Research Fellow in Algorithmic Sensing for Music in the mica lab, based at The Bridge Studios. She develops machine learning methods for sensing nuanced musical interactions with hand-worn wearable technology.</p>
+            <p>Jingwei previously worked as a postdoctoral researcher at Queen Mary University of London's Centre for Digital Music, using linear algebra to make audio neural networks smaller and more efficient. Her PhD in Computer Music at UC San Diego, part of IRCAM's REACH project, explored brain-inspired models of perception for expressive and interactive music systems. She is also a hip-hop dancer.</p>
+            <ul class="plinks">
+              <li><a href="https://www.linkedin.com/in/jingwei-liu-0492a0267/">LinkedIn</a></li>
+              <li><a href="https://scholar.google.com/citations?user=St7jCKUAAAAJ&amp;hl=en">Google Scholar</a></li>
+              <li><a href="https://github.com/Jovie-Liu">GitHub</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://scholar.google.co.uk/citations?user=pVoC0_cAAAAJ&amp;hl=en"><div class="disc"><img src="/images/profiles/seb.jpeg" alt="Portrait of Seb Madgwick"></div></a>
-          <b>Seb Madgwick</b><span>Co-Investigator<br><a href="https://x-io.co.uk/">x-io Technologies</a></span>
+        <div id="seb-madgwick">
+          <a class="pbtn" href="/people/#seb-madgwick"><div class="disc"><img src="/images/profiles/seb.jpeg" alt="Portrait of Seb Madgwick"></div></a>
+          <b>Seb Madgwick</b><span>Co-Investigator<br>Founder of x-io Technologies</span>
+          <div class="pbio" hidden>
+            <p class="prole">Outside-In Co-Investigator · Founder of <a href="https://x-io.co.uk/">x-io Technologies</a></p>
+            <p>Seb Madgwick (he/him) is the founder and director of x-io Technologies, a Bristol company that designs and makes inertial measurement units (IMUs), and a leading expert in IMU development. He is a Co-Investigator on <a href="/projects/outside-in/">Outside Interactions</a>, where x-io is a project partner.</p>
+            <p>Seb created the <a href="https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/">Madgwick sensor fusion algorithm</a>, which estimates orientation from motion sensors, during his PhD in Mechanical Engineering at the University of Bristol. First published in 2011 and cited by thousands of research papers, it lives on as x-io's open-source Fusion library.</p>
+            <ul class="plinks">
+              <li><a href="https://x-io.co.uk/about/">x-io Technologies</a></li>
+              <li><a href="https://www.linkedin.com/in/sebmadgwick/">LinkedIn</a></li>
+              <li><a href="https://scholar.google.com/citations?user=pVoC0_cAAAAJ&amp;hl=en">Google Scholar</a></li>
+              <li><a href="https://github.com/xioTechnologies">GitHub</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://www.linkedin.com/in/maisie-palmer/"><div class="disc"><img src="/images/profiles/maisie.png" alt="Portrait of Maisie Palmer"></div></a>
+        <div id="maisie-palmer">
+          <a class="pbtn" href="/people/#maisie-palmer"><div class="disc"><img src="/images/profiles/maisie.png" alt="Portrait of Maisie Palmer"></div></a>
           <b>Maisie Palmer</b><span>PhD Student<br>2024 –</span>
+          <div class="pbio" hidden>
+            <p class="prole">PhD Student since 2024</p>
+            <p>Maisie Palmer (she/her) is a PhD researcher in the mica lab, working at the intersection of music performance and interactivity. Her PhD explores the perceptual and sensory properties of materials and the crossmodal correspondences between them and sound, from how people link sounds with squishy, deformable shapes (<a href="https://doi.org/10.1145/3715336.3735797">It Sounds Squishy</a>) to Fibrephonic, which combines traditional textile making with wearable sensing to create performance costumes that respond to movement.</p>
+            <p>Maisie studied Audio and Music Technology at UWE Bristol, with a year building synthesiser plug-ins in C++ at GForce Software. Before her PhD she was a research intern on the Soma project.</p>
+            <ul class="plinks">
+              <li><a href="https://maisiepalmer.github.io/">Website</a></li>
+              <li><a href="https://www.linkedin.com/in/maisie-palmer/">LinkedIn</a></li>
+              <li><a href="https://scholar.google.com/citations?user=RmFEaNIAAAAJ&amp;hl=en">Google Scholar</a></li>
+            </ul>
+          </div>
         </div>
-        <div>
-          <a href="https://dompotts.com"><div class="disc"><img src="/images/profiles/dom-pots.jpg" alt="Portrait of Dom Potts"></div></a>
-          <b>Dom Potts</b><span><a href="https://scholar.google.com/citations?user=-YPeCboAAAAJ&amp;hl=en">Lecturer in Computer Science</a></span>
+        <div id="dom-potts">
+          <a class="pbtn" href="/people/#dom-potts"><div class="disc"><img src="/images/profiles/dom-pots.jpg" alt="Portrait of Dom Potts"></div></a>
+          <b>Dom Potts</b><span>Research Fellow<br>Lecturer in Computer Science</span>
+          <div class="pbio" hidden>
+            <p class="prole">Outside-In Research Fellow · Lecturer in Computer Science at UWE Bristol</p>
+            <p>Dom Potts (he/him) is a Lecturer in Computer Science at UWE Bristol, specialising in human-computer interaction, and a researcher in the mica lab. He is a Research Fellow on <a href="/projects/outside-in/">Outside Interactions</a>, exploring new musical interfaces, and works on EqualMotion, which makes motion capture accessible for the creative industries.</p>
+            <p>Dom completed his PhD at Lancaster University, exploring how people make, modify and use physical tools in augmented reality, then worked as a postdoctoral researcher at the University of Bath on emotion recognition in virtual reality. He remains a visiting researcher in Bath's REVEAL lab.</p>
+            <ul class="plinks">
+              <li><a href="https://people.uwe.ac.uk/Person/DominicPotts">UWE profile</a></li>
+              <li><a href="https://dompotts.com/">Website</a></li>
+              <li><a href="https://www.linkedin.com/in/dom-p-85a31b232/">LinkedIn</a></li>
+              <li><a href="https://scholar.google.com/citations?user=-YPeCboAAAAJ&amp;hl=en">Google Scholar</a></li>
+              <li><a href="https://orcid.org/0000-0002-4607-289X">ORCID</a></li>
+            </ul>
+          </div>
         </div>
         <div>
           <div class="disc"><img src="/images/profiles/anon.png" alt="Placeholder silhouette"></div>

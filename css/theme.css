@@ -27,6 +27,9 @@ body {
   font-family: var(--body);
   font-size: 19px;
   line-height: 1.55;
+  /* At least a screen tall, so the footer sits at the bottom on short pages */
+  min-height: 100vh; min-height: 100dvh;
+  display: flex; flex-direction: column;
 }
 
 h1, h2, h3 {
@@ -85,7 +88,7 @@ main .titleband.blush { background: var(--blush-tint), rgba(252, 237, 237, .8); 
 }
 
 /* ---------- Page structure ---------- */
-main { position: relative; }
+main { position: relative; flex: 1 0 auto; } /* takes up any spare height, not the footer */
 main section, main header { position: relative; }
 main section > .wrap, main header > .wrap { position: relative; z-index: 1; }
 section { padding: 36px 0; }
@@ -189,6 +192,55 @@ section.above { z-index: 1; }
 }
 @media (max-width: 600px) {
   .people > div, .people.small > div { width: calc((100% - 20px) / 2); }
+}
+
+/* Each team member's drawer (people/people.js): opens under their row on hover, tap or Tab */
+.people .pbtn { display: block; max-width: 140px; margin: 0 auto 10px; border-radius: 50%; }
+.people .pbtn .disc { position: relative; margin: 0; transition: transform .15s ease, box-shadow .15s ease, background .15s; }
+.people .pbtn:focus-visible { outline: none; }
+.people .pbtn:focus-visible .disc { outline: 3px solid var(--charcoal); outline-offset: 3px; }
+.people > div[id] > b { cursor: pointer; transition: color .15s; }
+.people > div.on .pbtn .disc { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(168, 80, 90, .22); background: var(--rose); }
+.people > div.on > b { color: var(--rose); }
+/* While a drawer is open, everyone else gets the landing-banner tint */
+.people .pbtn .disc img { transition: filter .2s; }
+.people .pbtn .disc::after {
+  content: ""; position: absolute; inset: 5px; border-radius: 50%; pointer-events: none;
+  background: var(--pink); mix-blend-mode: multiply; opacity: 0; transition: opacity .2s;
+}
+.people.picking > div:not(.on) .disc img { filter: grayscale(.55) contrast(.9) brightness(1.05); }
+.people.picking > div:not(.on) .pbtn .disc::after { opacity: .4; }
+.people > div.drawer { width: 100%; position: relative; text-align: left; margin: -4px 0 6px; }
+.drawer .notch {
+  position: absolute; top: -9px; left: 0; z-index: 1; width: 18px; height: 18px; border-radius: 3px;
+  background: #fff; transform: translateX(calc(var(--x) - 9px)) rotate(45deg);
+  transition: transform .18s cubic-bezier(.2, .8, .2, 1);
+}
+.drawer .din { position: relative; overflow: hidden; background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(61, 59, 62, .1); }
+.drawer .dcontent { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: start; padding: 26px 76px 26px 30px; }
+.drawer .dcontent img { width: 150px; aspect-ratio: 1; object-fit: cover; border-radius: 12px; }
+.drawer .dbio { max-width: 660px; }
+.drawer .dbio h2 { margin: 0 0 .1em; text-align: left; font-size: 1.5rem; }
+.drawer .drole { font-family: var(--head); color: var(--rose); font-size: 15px; margin: 0 0 .8em; }
+.drawer .dbio p:not(.drole) { margin: 0 0 .7em; line-height: 1.55; }
+.drawer .dlinks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.drawer .dlinks a {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%;
+  background: var(--blush); color: var(--rose); text-decoration: none; font-size: 16px; transition: background .15s, color .15s;
+}
+.drawer .dlinks a:hover, .drawer .dlinks a:focus-visible { background: var(--rose); color: #fff; }
+.drawer .dclose {
+  position: absolute; top: 18px; right: 18px; z-index: 1; width: 36px; height: 36px; border-radius: 50%; border: 0;
+  background: var(--blush); color: var(--rose); cursor: pointer; font-size: 1rem;
+}
+.drawer .dclose:hover, .drawer .dclose:focus-visible { background: var(--rose); color: #fff; }
+@media (max-width: 700px) {
+  .drawer .dcontent { grid-template-columns: 1fr; gap: 14px; padding: 22px 18px; }
+  .drawer .dcontent img { width: 96px; }
+  .drawer .dclose { top: 12px; right: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drawer .notch, .people .pbtn .disc, .people .pbtn .disc img, .people .pbtn .disc::after { transition: none; }
 }
 
 /* ---------- Video with audio description (project pages) ---------- */
