@@ -200,6 +200,9 @@ section.above { z-index: 1; }
 .people .pbtn:focus-visible { outline: none; }
 .people .pbtn:focus-visible .disc { outline: 3px solid var(--charcoal); outline-offset: 3px; }
 .people > div[id] > b { cursor: pointer; transition: color .15s; }
+/* Bios and links are read into the drawer. Hidden with CSS, not the hidden attribute,
+   so tools that read the raw HTML (search engines, link checkers) still see them. */
+.pbio { display: none; }
 .people > div.on .pbtn .disc { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(168, 80, 90, .22); background: var(--rose); }
 .people > div.on > b { color: var(--rose); }
 /* While a drawer is open, everyone else gets the landing-banner tint */
