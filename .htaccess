@@ -1,5 +1,7 @@
 RewriteEngine On
-RewriteCond %{SERVER_PORT} !=443
+# One address for the site: https://micalab.org (no www)
+RewriteCond %{SERVER_PORT} !=443 [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^(.*)$ https://micalab.org/$1 [R=301,L]
 
 # Outside-In moved to the projects section

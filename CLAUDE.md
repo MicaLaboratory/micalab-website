@@ -30,6 +30,7 @@ Design rules (palette, type, waveforms, components) are in `DESIGN.md`. Read it 
   - In-text citations link to `#ref-…` ids in Further reading.
   - `values/story/`: "Why I wrote these values" by Tom, with one footnote (`#fn-mad` / `#fnref-mad`).
   - The source text is `mica_lab_values.md` (not in git).
+  - When launching, also add `/values/` and `/values/story/` to `sitemap.xml`.
 - `gallery.js`: the image galleries and lightbox (see Projects).
 - `nav.js` / `footer.js` inject the shared nav and footer into `#site-nav` / `#site-footer` on `DOMContentLoaded`. Every page includes both in `<head>`.
   - `nav.js` sets `aria-current="page"` on the link for the current path, and toggles `.open` on the mobile menu button.
@@ -59,6 +60,15 @@ Inside `main`:
 - `section`s, alternating `.blush` and white, each with a `.wrap`: a centred 1140px content column. Coloured bands and waveforms run full width; content stays in the column.
 
 The h1 is the page title, so sections use `h2`. When adding a page, copy an existing one and add the link to the `<ul>` in `nav.js`.
+
+## SEO and sharing
+
+- Each page's `<head>`, after the viewport tag, has: a `description` (under ~160 characters), a `canonical` link to its `https://micalab.org/…/` address, Open Graph tags (`og:title`, `og:description`, `og:url`, `og:image` plus `og:image:alt`, absolute URLs) with `twitter:card`, and the favicon links. Copy the block when adding a page and change the page-specific values.
+- `og:image` is `/images/share.jpg` (1200×630 card: wordmark, subtitle, pink waveform on charcoal) unless the page has its own picture (project pages use their lead or tile image).
+- Favicons: `favicon.svg` (the waveform mark, pink on a charcoal rounded square, built from `slideAssets/…/mica-lab-mark-colour.svg`), `favicon.ico` (16/32/48), `apple-touch-icon.png` (180), `images/icon-192.png`.
+- The landing page has a JSON-LD `ResearchOrganization` block (UWE as parent, Tom as founder, the YouTube channel in `sameAs`). Keep it in step with the hero text.
+- `sitemap.xml` lists the public pages. Add new pages to it. The values pages are left out until they are launched (linked from the site).
+- `.htaccess` redirects http and `www.` to `https://micalab.org`.
 
 ## Publications
 
