@@ -4,7 +4,7 @@
 <title>mica lab: Projects</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/theme.css?v=17">
+<link rel="stylesheet" href="/css/theme.css?v=18">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +13,7 @@
 <script src="/footer.js"></script>
 <script src="/previews.js"></script>
 <script src="/projects/projects.js"></script>
+<script src="/gallery.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,31 +38,44 @@
           </a>
         </li>
         <li>
-          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-card.svg)">
+          <a class="ptile" href="/projects/mimu/">
+            <img src="/images/projects/mimu.jpg" alt="">
+            <span class="pname">MiMU Gloves</span>
+          </a>
+        </li>
+        <li>
+          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-quote.svg)">
             <span class="pname">Project 2</span><span class="psoon" aria-hidden="true">Coming soon</span>
           </button>
         </li>
         <li>
-          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-quote.svg)">
+          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-panel.svg)">
             <span class="pname">Project 3</span><span class="psoon" aria-hidden="true">Coming soon</span>
           </button>
         </li>
         <li>
-          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-panel.svg)">
+          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-divider.svg)">
             <span class="pname">Project 4</span><span class="psoon" aria-hidden="true">Coming soon</span>
           </button>
         </li>
         <li>
-          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/wave-divider.svg)">
+          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/page-band.svg)">
             <span class="pname">Project 5</span><span class="psoon" aria-hidden="true">Coming soon</span>
           </button>
         </li>
-        <li>
-          <button class="ptile soon" type="button" data-soon style="--wave:url(/images/waves/page-band.svg)">
-            <span class="pname">Project 6</span><span class="psoon" aria-hidden="true">Coming soon</span>
-          </button>
-        </li>
       </ul>
+    </div>
+  </section>
+
+  <section class="blush">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <!-- Each project's gallery, copied from its page (data-preview="gallery"), first 12 photos.
+           Add a galleryhead and a data-from box when another project gets one. -->
+      <div class="galleryhead"><h3>MiMU Gloves</h3><a href="/projects/mimu/#gallery">All 29 photos <i class="fa fa-arrow-right" aria-hidden="true"></i></a></div>
+      <div data-from="/projects/mimu/" data-pick="gallery" data-items="li" data-limit="12">
+        <p>See the photos on the <a href="/projects/mimu/">MiMU Gloves page</a>.</p>
+      </div>
     </div>
   </section>
 </main>

@@ -20,18 +20,22 @@ Design rules (palette, type, waveforms, components) are in `DESIGN.md`. Read it 
   - Order on a project page: head (title, with the funder's logo in `.projside` on the right), video, about (opening paragraphs), `<section id="more">` with the longer text, then credits (Collaborators, Funders) and pubs.
   - Collaborators and Funders are `<li><a><span class="clogo"><img alt=""></span>Name</a></li>` rows with small greyscale logos from `images/partners/` (colour on hover). Pale logos get `class="pale"`, which uses the `#ink` filter defined inside the credits block.
   - Placeholder tiles are `<button class="ptile soon" data-soon>` with a faint waveform (`--wave`), and open a "coming soon" pop-up. To add a project: copy `projects/outside-in/`, put a square image in `images/projects/`, and turn the button into `<a class="ptile" href="/projects/<name>/">` with an `<img alt="">` and `.pname`.
-  - Each project page's Publications list fills itself from `/publications/`, keeping the rows tagged with that project: `<article class="srow" data-proj="outside-in">`. Outside-In's tag is on every paper whose PDF acknowledges grant MR/X036103/1.
+  - Each project page's Publications list fills itself from `/publications/`, keeping the rows tagged with that project: `<article class="srow" data-proj="outside-in">`. Outside-In's tag is on every paper whose PDF acknowledges grant MR/X036103/1. MiMU's (`mimu`) is on the glove papers, 2011–2020, plus Gulf (2026), which has both tags.
+  - Projects so far: Outside Interactions (`/projects/outside-in/`) and MiMU Gloves (`/projects/mimu/`). A project without a video can open with a `figure.leadimg` photo instead.
+  - Galleries (`gallery.js`, loaded by each project page and `/projects/`): `<ul class="gallery" data-preview="gallery">` of `<li><a href="full.jpg" data-caption="…"><img src="thumb-t.jpg" alt="…" loading="lazy"></a></li>`. Clicking opens a lightbox (built by the script) with the alt text and caption, arrow keys and prev/next buttons within that gallery. Images live in `images/projects/<name>/`: full size at most 1400px, plus a 480px square `-t.jpg` thumbnail. GIFs are saved as stills (no autoplaying animation). Captions name the people shown and credit the photographer where known.
+  - The `/projects/` page ends with a Gallery section: for each project with a gallery, a `.galleryhead` (h3 name and page link) and a `<div data-from="/projects/<name>/" data-pick="gallery" data-items="li" data-limit="12">` (the first 12; the link says how many there are in all, so update it when photos are added). The MiMU page has no `.pagewave`: it is too tall.
 - `values/`: the lab values. Not linked from anywhere yet (the landing page says "values-led" without a link), but deployed and reachable by URL. To launch it, link the word "values" in the landing description to `/values/`.
   - It holds a Standard and an Easy Read version (`#v-standard`, `#v-easy-read`). `values/switch.js` swaps them; `/values/#easy-read` opens Easy Read. Without JS both show.
   - Each value has a line icon in `images/values/` (64px viewBox, blush disc, charcoal 2.2 stroke, one rose accent). Both versions share them.
   - In-text citations link to `#ref-…` ids in Further reading.
   - `values/story/`: "Why I wrote these values" by Tom, with one footnote (`#fn-mad` / `#fnref-mad`).
   - The source text is `mica_lab_values.md` (not in git).
+- `gallery.js`: the image galleries and lightbox (see Projects).
 - `nav.js` / `footer.js` inject the shared nav and footer into `#site-nav` / `#site-footer` on `DOMContentLoaded`. Every page includes both in `<head>`.
   - `nav.js` sets `aria-current="page"` on the link for the current path, and toggles `.open` on the mobile menu button.
   - There's no "Home" or "Join Us" link: the logo goes home.
 - `css/theme.css` holds the whole site style; W3.CSS is no longer used. `css/style.css` is the old vendored W3.CSS and isn't linked from anywhere.
-  - CSS is linked with `?v=17` for cache busting. Bump it on all 8 pages when the CSS changes.
+  - CSS is linked with `?v=18` for cache busting. Bump it on all 9 pages when the CSS changes.
 - External assets: Font Awesome 6.5.2 (cdnjs), Google Fonts Questrial (fallback for Century Gothic headings). The body font is Corbel, which isn't a web font, so visitors without it get Segoe UI, Helvetica Neue or Arial.
 - `images/`:
   - `banner.jpg`: project collage, the photo strip on the landing page
