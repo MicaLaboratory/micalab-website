@@ -334,6 +334,8 @@ details.adtext p { margin: .8em 0 0; }
 .credits li a:hover .clogo, .credits li a:focus-visible .clogo { border-color: var(--rose); }
 .credits li a:hover img, .credits li a:focus-visible img { filter: none; opacity: 1; }
 .credits .grant { display: block; margin: 4px 0 0 98px; font-size: 14px; }
+.credits .morelinks li a { display: inline; text-decoration: underline; }
+.credits .albumsnote { margin: 0 0 12px; }
 @media (max-width: 600px) { .credits { grid-template-columns: 1fr; } }
 .projpubs { max-width: 1000px; margin: 0 auto; }
 
