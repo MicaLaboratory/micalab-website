@@ -49,9 +49,9 @@ done
 
 run_mirror() {
   lftp -c "
-    set net:max-retries 2; set net:timeout 20;
+    set net:max-retries 6; set net:timeout 20; set net:reconnect-interval-base 5;
     open --env-password -u \"$DEPLOY_USER\" \"sftp://$DEPLOY_HOST\";
-    mirror --reverse --only-newer --no-perms --delete --parallel=4 $1 $EXCLUDES . \"$DEPLOY_PATH\"
+    mirror --reverse --only-newer --no-perms --delete --parallel=2 $1 $EXCLUDES . \"$DEPLOY_PATH\"
   "
 }
 
