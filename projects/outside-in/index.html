@@ -4,7 +4,7 @@
 <title>mica lab: Outside Interactions</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/theme.css?v=16">
+<link rel="stylesheet" href="/css/theme.css?v=17">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,13 +17,11 @@
 <a class="skip" href="#main">Skip to content</a>
 <div id="site-nav"></div>
 
-<!-- A project page. The projects grid shows it as a pop-up by copying the
-     blocks marked data-preview: head, video, about, credits, pubs. -->
 <main id="main">
   <div class="pagewave"></div>
 
   <header class="titleband blush">
-    <div class="wrap projhead" data-preview="head">
+    <div class="wrap projhead">
       <p class="back"><a href="/projects/"><i class="fa fa-arrow-left" aria-hidden="true"></i> Projects</a></p>
       <div class="projtitle">
         <div>
@@ -31,7 +29,6 @@
           <p class="sub">UKRI Future Leaders Fellowship</p>
         </div>
         <div class="projside">
-          <a class="readmore" href="/projects/outside-in/">Read more<span class="sr-only"> about Outside Interactions</span> <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
           <img class="funderlogo" src="/images/logos/ukri-grey.svg" alt="UK Research and Innovation">
         </div>
       </div>
@@ -40,7 +37,7 @@
 
   <section class="blush" style="padding-top:28px">
     <div class="wrap">
-      <div class="video" data-preview="video">
+      <div class="video">
         <div class="frame">
           <iframe src="https://www.youtube.com/embed/8oR49gTTFco" title="Outside Interactions introduction video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
@@ -63,7 +60,7 @@
 
   <section>
     <div class="wrap">
-      <div class="prose" data-preview="about">
+      <div class="prose">
         <p class="lede-big">The Outside Interactions project is supported by a UKRI Future Leaders Fellowship held by Professor Tom Mitchell, and will explore a novel approach to human computer interaction along with new methods for co-designing digital musical instruments (DMIs) with non-technical and physically impaired musicians.</p>
         <p>The project takes a disruptive and inclusive approach that will reshape the fundamental practice of DMI design, inviting broader participation in the development of new musical instruments and future visions of musicianship.</p>
       </div>
@@ -71,7 +68,6 @@
   </section>
 
 
-  <!-- The rest of the project: on this page only, not in the pop-up. -->
   <section id="more" class="blush above">
     <div class="wrap">
       <div class="prose">
@@ -88,8 +84,8 @@
 
   <section>
     <div class="wrap">
-      <div class="credits" data-preview="credits">
-        <!-- Tone curve for pale logos (as on Contact); inside this block so the pop-up gets it too -->
+      <div class="credits">
+        <!-- Tone curve for pale logos (as on Contact) -->
         <svg width="0" height="0" style="position:absolute" aria-hidden="true">
           <filter id="ink" color-interpolation-filters="sRGB">
             <feColorMatrix type="saturate" values="0"/>
@@ -121,7 +117,7 @@
   </section>
 
   <section class="blush above">
-    <div class="wrap" data-preview="pubs">
+    <div class="wrap">
       <h2>Publications</h2>
       <!-- Filled from the publications page: every paper tagged data-proj="outside-in" -->
       <div class="projpubs" data-from="/publications/" data-pick="list" data-items=".srow" data-match='[data-proj~="outside-in"]' data-drop=".shead, .more-btn, .ell" data-reveal=".more" data-keep-headings>

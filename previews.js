@@ -8,7 +8,7 @@
 // data-reveal=".x" un-hides elements in the copy.
 // If loading fails, the fallback text already inside the div stays.
 // fillPreviews(root) fills every data-from box inside root, including boxes
-// that arrive inside a copy (the project pop-ups use this).
+// that arrive inside a copy.
 (function () {
   const pages = {};
   function load(url) {
