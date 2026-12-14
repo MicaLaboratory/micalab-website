@@ -336,7 +336,12 @@ details.adtext p { margin: .8em 0 0; }
 .credits .grant { display: block; margin: 4px 0 0 98px; font-size: 14px; }
 .credits .morelinks li a { display: inline; text-decoration: underline; }
 .credits .albumsnote { margin: 0 0 12px; }
-@media (max-width: 600px) { .credits { grid-template-columns: 1fr; } }
+.credits .teamlist li { margin: 0 0 12px; }
+.credits .wide { grid-column: 1 / -1; }
+.credits .wide ul { columns: 2; column-gap: 48px; }
+.credits .wide li { break-inside: avoid; }
+.credits .teamlist .role { display: block; font-size: 14px; }
+@media (max-width: 600px) { .credits { grid-template-columns: 1fr; } .credits .wide ul { columns: 1; } }
 .projpubs { max-width: 1000px; margin: 0 auto; }
 
 /* The "coming soon" pop-up for placeholder project tiles */
@@ -539,3 +544,6 @@ html:has(.lightbox[open]) { overflow: hidden; }
   .herozone .herowave { opacity: .18; }
   .pagewave { opacity: .16; }
 }
+
+/* Small "In memory of" line at the foot of a project page (Transmission) */
+.memorial { text-align: center; font-size: 14px; margin: 40px 0 0; }

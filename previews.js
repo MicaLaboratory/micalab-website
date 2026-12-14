@@ -3,7 +3,8 @@
 // so the previews follow the pages without being edited by hand.
 // Optional: data-items=".srow" picks out the items, then
 //   data-match='[data-proj~="x"]' keeps only the items matching that selector, and
-//   data-limit="3" keeps only the first 3;
+//   data-limit="3" keeps only the first 3, and
+//   data-first="selector" moves the matching items to the top;
 // data-drop=".x, .y" removes elements from the copy;
 // data-reveal=".x" un-hides elements in the copy.
 // If loading fails, the fallback text already inside the div stays.
@@ -54,6 +55,14 @@
           it.remove();
           return false;
         });
+        const first = box.dataset.first;
+        if (first) {
+          const lead = items.filter(function (it) { return it.matches(first); });
+          if (lead.length) {
+            items[0].before(...lead);
+            items = lead.concat(items.filter(function (it) { return !lead.includes(it); }));
+          }
+        }
         const limit = Number(box.dataset.limit) || items.length;
         items.forEach(function (it, i) { if (i >= limit) it.remove(); });
       }
