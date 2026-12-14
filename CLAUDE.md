@@ -110,12 +110,10 @@ The lab is inclusive and accessibility-focused:
 - Icon-only links need an `aria-label`.
 - Decorative icons get `aria-hidden="true"`.
 
-## Current state (as of 2026-11-15)
+## Current state (as of 2026-12-14)
 
 - The redesign (direction B, from the slide template) was built on the `redesign` branch on 2026-11-15. The old W3 site is on `main`.
-- The Research Fellow posts on Outside Interactions have closed:
-  - **Algorithmic Sensing for Music** was filled by Jingwei Liu.
-  - **Digital Musical Instrument Design** shows as "Announced soon" on People. Update it when the appointment is announced.
+- Both Research Fellow posts on Outside Interactions are filled: **Algorithmic Sensing for Music** by Jingwei Liu, and **Digital Musical Instrument Design** by Amina Kobenova (announced 2026-12-14).
 - Footer social links: the mica lab YouTube channel (`youtube.com/@mica-lab`), then Tom's X (`x.com/teamaxe`), LinkedIn and Bluesky. `body` is a flex column at least a screen tall and `main` grows to fill it, so on short pages the footer sits at the bottom of the window. The footer partner logos link to UKRI and The Bridge Studios (UWE page).
 
 ## Deploying
