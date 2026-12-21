@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>mica lab: EqualMotion</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="EqualMotion is an accessible, body-agnostic motion capture system for the creative industries, co-designed with disabled artists and movement practitioners.">
+<link rel="canonical" href="https://micalab.org/projects/equalmotion/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mica lab">
+<meta property="og:title" content="EqualMotion">
+<meta property="og:description" content="EqualMotion is an accessible, body-agnostic motion capture system for the creative industries, co-designed with disabled artists and movement practitioners.">
+<meta property="og:url" content="https://micalab.org/projects/equalmotion/">
+<meta property="og:image" content="https://micalab.org/images/projects/equalmotion/dancers.jpg">
+<meta property="og:image:alt" content="Two dancers on a studio floor, their movement drawn as glowing figures on a large screen behind them">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/theme.css?v=21">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<script src="/nav.js"></script>
+<script src="/footer.js"></script>
+<script src="/previews.js"></script>
+<script src="/gallery.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+
+<main id="main">
+  <!-- No .pagewave: the page is too tall for it (see DESIGN.md §4) -->
+
+  <header class="titleband blush">
+    <div class="wrap projhead">
+      <p class="back"><a href="/projects/"><i class="fa fa-arrow-left" aria-hidden="true"></i> Projects</a></p>
+      <div class="projtitle">
+        <div>
+          <h1>EqualMotion</h1>
+          <p class="sub">Accessible motion capture for the creative industries</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="blush" style="padding-top:28px">
+    <div class="wrap">
+      <div class="video">
+        <div class="frame">
+          <iframe src="https://www.youtube.com/embed/ziUWtn4Ag6Y" title="EqualMotion (video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+        <p class="lede-big">EqualMotion is a wearable motion capture system that fits the body wearing it, co-designed with disabled artists, dancers and musicians so that everyone can take part in making digital performance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" class="blush">
+    <div class="wrap">
+      <div class="prose">
+        <p style="margin-top:0">Motion capture is used more and more in performance, animation and mixed reality, but affordable systems are built around assumptions about what a body is. They ask users to calibrate in poses such as the "T-pose", track a standard skeleton, show everyone as the same non-disabled avatar, and ignore wheelchairs, crutches and prosthetics. For many disabled practitioners that makes motion capture unusable, or only usable by hacking it. Seeing your movement drawn on a body that isn't yours can also be alienating, and commercial systems cost more than most artists and community groups can afford.</p>
+        <p>EqualMotion takes a different starting point. Guided by the social model of disability and the principle of "nothing about us without us", the team included disabled and non-disabled researchers, and the design came out of workshops with critical disability researchers, disabled movement practitioners and motion capture engineers. The suit is a network of <a href="https://x-io.co.uk/">x-io</a> x-IMU3 sensors that can be worn anywhere on the body or fixed to a mobility aid. A user's motion profile grows outwards from one "root" sensor, and each further sensor is named in the user's own words and mapped to their own range of movement.</p>
+        <figure class="leadimg">
+          <img src="/images/projects/equalmotion/dancers.jpg" alt="Two dancers on a studio floor, their movement drawn as glowing figures on a large screen behind them.">
+          <figcaption>Anna Seymour (left) and Annie Edwards wearing EqualMotion at the showcase at the Bridge Studios, UWE Bristol.</figcaption>
+        </figure>
+        <p>Calibration is personal too: users choose or make their own poses, seated or lying down if they like. On screen, a user's body first appears as nodes lost in a constellation of others. As they begin to move, the nodes that aren't theirs fade away and their own come forward, forming an abstract line-and-node figure of their body, rather than forcing them into an avatar that isn't them.</p>
+        <p>The system was shaped through case studies in dance and music, and in collaboration with <a href="https://mimugloves.com/">MiMU</a>, Dyskinetic and Candoco Dance Company. It is built on a custom kinematic engine, released as a <a href="https://github.com/xioTechnologies/IMU-Mocap">public software package</a>, and has been used live at a showcase at the Bridge Studios at UWE Bristol, in a performance at the V&amp;A and in demonstrations at the Bristol Technology Festival.</p>
+        <p>We dedicate this work to Kat Hawkins, who died during the project. Their methods, critiques and design ideas were central to EqualMotion.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <!-- Thumbnails (-t.jpg, 480px square) open the full image in a lightbox (gallery.js).
+           The /projects/ page copies this list (data-preview="gallery"). -->
+      <ul class="gallery" data-preview="gallery">
+        <li><a href="/images/projects/equalmotion/film-anna.jpg" data-caption="Anna Seymour dancing in EqualMotion. Still from the EqualMotion film by Cameron Medford-Hawkins."><img src="/images/projects/equalmotion/film-anna-t.jpg" alt="A dancer in red tracksuit trousers, with sensors strapped to her arms, moves in front of a dark screen filled with glowing blue and white shapes traced by her movement." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/film-kris.jpg" data-caption="Kris Halpin in the EqualMotion suit. Still from the EqualMotion film by Cameron Medford-Hawkins."><img src="/images/projects/equalmotion/film-kris-t.jpg" alt="A musician in a wheelchair, wearing sensors on his head, chest, arms and gloved hands, raises one arm in a studio while a woman watches from the side." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/film-annie.jpg" data-caption="Annie Edwards wearing EqualMotion sensors. Still from the EqualMotion film by Cameron Medford-Hawkins."><img src="/images/projects/equalmotion/film-annie-t.jpg" alt="Close-up of a dancer crouching on a studio floor, with sensors strapped to her arms, thigh, hand and bare feet, their lights glowing blue." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/film-amber.jpg" data-caption="Amber demonstrates EqualMotion at the showcase. Still from the EqualMotion film by Cameron Medford-Hawkins."><img src="/images/projects/equalmotion/film-amber-t.jpg" alt="A smiling woman wearing a sensor harness and headband stands before two screens, one showing a skeleton figure with joint angles and the other a figure in a virtual landscape, as the audience watches." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/dancers.jpg" data-caption="Anna Seymour (left) and Annie Edwards wearing EqualMotion at the showcase at the Bridge Studios, UWE Bristol."><img src="/images/projects/equalmotion/dancers-t.jpg" alt="Two dancers on a studio floor, their movement drawn as glowing figures on a large screen behind them." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0475.jpg" data-caption="Dancers at the showcase, under a quotation from Kat Hawkins."><img src="/images/projects/equalmotion/showcase-0475-t.jpg" alt="Two dancers lying on the floor beneath a screen with a quotation from Kat Hawkins: &quot;We're building here, a world that can encompass some of our experiences and forms that can speak to who we are, and who we can be both concrete and liquid and gas all at once.&quot;" loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0476.jpg" data-caption="Captured movement drawn into a virtual landscape at the showcase."><img src="/images/projects/equalmotion/showcase-0476-t.jpg" alt="A large screen showing glowing abstract figures above white cloud-like shapes, with a person at a laptop in front." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0473.jpg" data-caption="Kris Halpin introduces the music case study at the showcase."><img src="/images/projects/equalmotion/showcase-0473-t.jpg" alt="A musician in a wheelchair wearing the sensor suit speaks in front of a screen reading &quot;EqualMotion: Accessible Motion Capture for the Creative Industries&quot;." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0480.jpg" data-caption="Filming Kris Halpin in the EqualMotion suit."><img src="/images/projects/equalmotion/showcase-0480-t.jpg" alt="A camera operator in the foreground films a musician in a wheelchair wearing the sensor suit, as a speaker with a microphone looks on." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0478.jpg" data-caption="A demonstration of the EqualMotion software at the showcase."><img src="/images/projects/equalmotion/showcase-0478-t.jpg" alt="A performer wearing sensors gestures in front of a screen showing software, watched by a seated audience." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0477.jpg" data-caption="The panel discussion at the showcase."><img src="/images/projects/equalmotion/showcase-0477-t.jpg" alt="Four people seated on a blue sofa and chairs for a panel discussion, one wearing the sensor suit." loading="lazy"></a></li>
+        <li><a href="/images/projects/equalmotion/showcase-0472.jpg" data-caption="Presenting the project's aims at the showcase."><img src="/images/projects/equalmotion/showcase-0472-t.jpg" alt="A speaker presents in front of a slide titled &quot;EqualMotion – Overview&quot; listing the project's aims and outcomes, as another person looks on." loading="lazy"></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="blush">
+    <div class="wrap">
+      <div class="credits">
+        <div>
+          <h2>Team</h2>
+          <ul class="teamlist">
+            <li><a href="https://www.linkedin.com/in/freddie-collins-41555959/">Freddie Collins</a><span class="role">Kinosphere</span></li>
+            <li><a href="https://candoco.co.uk/people/annie-edwards/">Annie Edwards</a><span class="role">Dance artist</span></li>
+            <li><a href="/people/#imogen-fox">Imogen Fox</a><span class="role">Access producer</span></li>
+            <li><a href="https://krishalpin.com/">Kris Halpin</a><span class="role">Musician, Dyskinetic; music case study</span></li>
+            <li><a href="https://en.wikipedia.org/wiki/Kat_Hawkins">Kat Hawkins</a><span class="role">Researcher, Coventry University</span></li>
+            <li><a href="https://profiles.ucl.ac.uk/104428-clarice-hilton">Clarice Hilton</a><span class="role">Researcher, UCL</span></li>
+            <li><a href="/people/#seb-madgwick">Seb Madgwick</a><span class="role">x-io Technologies</span></li>
+            <li><a href="/people/#tom-mitchell">Tom Mitchell</a><span class="role">UWE Bristol</span></li>
+            <li><a href="/people/#dom-potts">Dom Potts</a><span class="role">UWE Bristol</span></li>
+            <li><a href="https://www.annaseymour.com/about/">Anna Seymour</a><span class="role">Dance artist and creative producer</span></li>
+            <li><a href="https://www.linkedin.com/in/phill-tew-13437138/">Phill Tew</a><span class="role">Kinosphere</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Collaborators</h2>
+          <ul>
+            <li><a href="https://x-io.co.uk/"><span class="clogo"><img src="/images/partners/xio.png" alt=""></span>x-io Technologies</a></li>
+            <li><a href="https://mimugloves.com/"><span class="clogo"><img src="/images/partners/mimu.png" alt=""></span>MiMU</a></li>
+            <li><a href="https://dyskinetic.net/"><span class="clogo"><img src="/images/partners/dyskinetic.png" alt=""></span>Dyskinetic</a></li>
+            <li><a href="https://www.candoco.co.uk/"><span class="clogo"><img src="/images/partners/candoco.png" alt=""></span>Candoco Dance Company</a></li>
+            <li><a href="https://www.anchoringaccess.com/"><span class="clogo"><i class="fa-solid fa-universal-access" aria-hidden="true"></i></span>Anchoring Access</a></li>
+            <li><a href="https://www.ucl.ac.uk/"><span class="clogo"><img src="/images/partners/ucl.svg" alt=""></span>UCL</a></li>
+            <li><a href="https://www.coventry.ac.uk/"><span class="clogo"><img src="/images/partners/coventry.png" alt=""></span>Coventry University</a></li>
+            <li><a href="https://www.uwe.ac.uk/"><span class="clogo"><img src="/images/partners/uwe.png" alt=""></span>UWE Bristol</a></li>
+          </ul>
+        </div>
+        <div class="wide">
+          <h2>Funders</h2>
+          <ul>
+            <li><a href="https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/"><span class="clogo"><img src="/images/partners/ukri.jpeg" alt=""></span>UKRI Future Leaders Fellowship</a><span class="grant">Grant MR/X036103/1, supporting Tom Mitchell and Dom Potts</span></li>
+            <li><a href="https://www.ukri.org/councils/innovate-uk/"><span class="clogo"><img src="/images/partners/innovate-uk.png" alt=""></span>Innovate UK</a><span class="grant">EqualMotion: Accessible motion capture for the creative industries (project 10101977), 2024–2026</span></li>
+            <li><a href="https://www.myworld-creates.com/funding/funded-projects/equalmotion-accessible-motion-capture-for-the-creative-industries/"><span class="clogo"><img src="/images/partners/myworld.jpg" alt=""></span>MyWorld</a><span class="grant">Collaborative Research and Development 2 (CR&amp;D)</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="credits">
+        <div>
+          <h2>Find out more</h2>
+          <ul class="morelinks">
+            <li><a href="https://www.myworld-creates.com/funding/funded-projects/equalmotion-accessible-motion-capture-for-the-creative-industries/">EqualMotion at MyWorld</a></li>
+            <li><a href="https://github.com/xioTechnologies/IMU-Mocap">IMU-Mocap software</a> (GitHub)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blush">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <!-- Filled from the publications page: every paper tagged data-proj="equalmotion" -->
+      <div class="projpubs" data-from="/publications/" data-pick="list" data-items=".srow" data-match='[data-proj~="equalmotion"]' data-drop=".shead, .more-btn, .ell" data-reveal=".more" data-keep-headings>
+        <p>See the papers from this project on the <a href="/publications/">publications page</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
