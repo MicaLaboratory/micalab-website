@@ -132,6 +132,7 @@ The waveform always sits on the right or bottom edge and bleeds off the slide. I
   - It may run behind text only because it's this faint. Keep it at or below that opacity, and fainter still on phones.
   - Leave it off very tall pages (Publications), where stretching flattens it into near-vertical lines.
   - Bands that hold detailed artwork, like the Outside-In diagram, sit above it (`section.above`).
+- The Bridge Studios page has its own waveform instead of `.pagewave`: `projects/bridge-studios/knotwave.js` draws the Bridge knot (geometry from `waveform-closing-with-bridge-knot.svg`) top-left, and its nine lines run down out of the knot into a rose waveform that sweeps across the whole page, calm at the top and livelier lower down. It is drawn to the page's real size (redrawn on resize) so the arcs stay round. It uses the same opacity and stroke as `.pagewave` (.28, .16 on phones; 1.3px).
 - The waveform is decorative, so use `alt=""` or a CSS background.
 - The slides don't animate. If the web version does, keep the motion slow and turn it off under `prefers-reduced-motion`.
 
