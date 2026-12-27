@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>mica lab: Isomorph</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Isomorph explored how sonification can help people make sense of complex data in virtual reality, through molecular simulation and robot teleoperation.">
+<link rel="canonical" href="https://micalab.org/projects/isomorph/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mica lab">
+<meta property="og:title" content="Isomorph">
+<meta property="og:description" content="Isomorph explored how sonification can help people make sense of complex data in virtual reality, through molecular simulation and robot teleoperation.">
+<meta property="og:url" content="https://micalab.org/projects/isomorph/">
+<meta property="og:image" content="https://micalab.org/images/projects/isomorph/graphene-vr.jpg">
+<meta property="og:image:alt" content="A sheet of graphene in virtual reality, with a ring of atoms picked out in blue and a hand controller pulling on it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/theme.css?v=22">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<script src="/nav.js"></script>
+<script src="/footer.js"></script>
+<script src="/previews.js"></script>
+<script src="/gallery.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+
+<main id="main">
+  <!-- No .pagewave: the page is too tall for it (see DESIGN.md §4) -->
+
+  <header class="titleband blush">
+    <div class="wrap projhead">
+      <p class="back"><a href="/projects/"><i class="fa fa-arrow-left" aria-hidden="true"></i> Projects</a></p>
+      <div class="projtitle">
+        <div>
+          <h1>Isomorph</h1>
+          <p class="sub">Interactive sonification in virtual reality</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="blush" style="padding-top:28px">
+    <div class="wrap">
+      <!-- Hosted here, not embedded: the Vimeo original (441255810) has wide black bars, cropped off in this copy -->
+      <figure class="video">
+        <div class="frame" style="aspect-ratio:708/360">
+          <video controls playsinline preload="metadata" poster="/images/projects/isomorph/vr-alanine-1.jpg" aria-label="Playing a simulated molecule in virtual reality (video with sound, no speech)" style="width:100%;height:100%;display:block"><source src="/images/projects/isomorph/17-alanine.mp4" type="video/mp4"></video>
+        </div>
+        <figcaption style="margin-top:8px;font-size:.875rem">Playing a simulated molecule, 17-alanine, in virtual reality: the faster it is moved, the louder and brighter the sound. There is no speech. Video by Alex Jones (<a href="https://zenodo.org/records/3965510">CC BY 4.0</a>).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+        <p class="lede-big">Isomorph explored how sonification, the use of sound to convey information, can help people make sense of complex data in immersive virtual reality. It was developed through two applications: molecular simulation and robot teleoperation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" class="blush">
+    <div class="wrap">
+      <div class="prose">
+        <p style="margin-top:0">Scientific data is typically represented visually, but sound has many benefits. It can be perceived in all directions, we process changes in sound much more rapidly than changes in what we see, and we have a remarkable ability to identify and interpret complex, dynamic sounds. In virtual reality, where there can be an overwhelming quantity of data to look at, sound can share the load. It can also convey things that are difficult to represent visually, such as the energy of a molecule or the level of radiation in a room.</p>
+        <p>Auditory aesthetics are often neglected when data is turned into sound. The results can be fatiguing, and sometimes lead people to turn the sound off entirely. Isomorph brought together music technology, composition, molecular science and robotics to create sonifications that are faithful to the underlying data while also attending to the aesthetics and musicality of the sound.</p>
+        <figure class="leadimg" style="max-width:640px">
+          <img src="/images/projects/isomorph/graphene-vr.jpg" alt="A grey honeycomb sheet of atoms in a dark virtual space, with a hexagonal ring of atoms picked out in blue and a hand controller pulling one atom out of place.">
+          <figcaption>Pulling on a sheet of graphene in VR. The blue ring is the path of atoms that is read out as sound.</figcaption>
+        </figure>
+        <p>The first application was molecular simulation. Scientists increasingly rely on computer models to observe, understand and make predictions about the microscopic world, where atoms and molecules are in constant motion. Can these microscopic vibrations be converted into sound, and what would they sound like? To find out, the team adapted techniques normally used to simulate acoustic instruments, and created "molecular musical instruments" from graphene, a carbon nanotube and a small, string-like molecule called 17-alanine. Each one traces a path through the atoms of a simulated molecule and turns their movement into a sound wave. Plucking, heating or pulling on the molecule changes its motion, and so its sound. The instruments can be played from a keyboard, inside music software, or by reaching into the simulation in VR.</p>
+        <p>To explore the aesthetic properties of the method, Joseph Hyde composed a short piece of music with the graphene instrument. All of its sounds, from the slowly evolving drones to the percussion, originate from the simulated sheet of atoms.</p>
+        <figure class="leadimg">
+          <iframe width="100%" height="166" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F867845803&amp;color=%23b5475f&amp;show_artwork=true" title="Graphene Music by Joseph Hyde (audio, SoundCloud)" allow="encrypted-media" loading="lazy" style="border:0;border-radius:12px"></iframe>
+          <figcaption><a href="https://soundcloud.com/user-688116459/mol-mus-instruments-graphene-music">Graphene Music</a> by Joseph Hyde (audio).</figcaption>
+        </figure>
+        <p>The second application was robot teleoperation, developed with the Bristol Robotics Laboratory and with advice from operators at Sellafield. In nuclear decommissioning, VR can give people a more intuitive way to control robots in hazardous places, but they have to attend to many streams of information at once. Working with a professional sound designer, the team created sounds for three of the most important: radiation, how close the robot is to an obstacle, and the load on its arm.</p>
+        <figure class="leadimg" style="max-width:640px">
+          <img src="/images/projects/isomorph/robot-hud.jpg" alt="A white robot arm in a virtual room with rusty walls, a wooden crate and a black pole, with a red dot, a row of coloured bars and a blue dial at the edges of the view.">
+          <figcaption>The robot arm in VR, with radiation, proximity and load shown visually. The study compared displays like this with sound. Figure from <a href="https://doi.org/10.3389/frvir.2022.904720">Bremner et al., 2022</a> (CC BY).</figcaption>
+        </figure>
+        <p>One set of sounds was literal and familiar: a Geiger counter for radiation, a parking sensor for proximity and a straining motor for load. The other was abstract. The familiar sounds decreased people's workload, while the abstract sounds increased it and were more stressful. The research continued in Virtually There, a project funded by the UKRI Trustworthy Autonomous Systems Hub, in which people used sound to identify hazards while managing a team of robots.</p>
+        <p>The two applications make sound in different ways. The molecular instruments generate it directly from the motion of the atoms, while the robot sounds were created by a sound designer and change with the data. Their aims are similar: to explore how auditory aesthetics can make sonification more expressive, more usable and less tiring, without compromising the accuracy of the data.</p>
+        <p>The same aims shaped The Alchemy of Chaos, made with Touretteshero, a sound art piece that translates a year of intensive ticcing episodes into a six-minute sonification. Work from the project was shown to the public at the Arnolfini and at Bristol Beacon (then Colston Hall).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <!-- Thumbnails (-t.jpg, 480px square) open the full image in a lightbox (gallery.js).
+           The /projects/ page copies this list (data-preview="gallery"). -->
+      <ul class="gallery" data-preview="gallery">
+        <li><a href="/images/projects/isomorph/graphene-vr.jpg" data-caption="Pulling on a sheet of graphene in VR. The blue ring is the path of atoms that is read out as sound."><img src="/images/projects/isomorph/graphene-vr-t.jpg" alt="A grey honeycomb sheet of atoms in a dark virtual space, with a hexagonal ring of atoms picked out in blue and a hand controller pulling one atom out of place." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/vr-alanine-1.jpg" data-caption="Playing the 17-alanine molecule in VR. Still from the video by Alex Jones (CC BY 4.0)."><img src="/images/projects/isomorph/vr-alanine-1-t.jpg" alt="A long chain of grey, white, red and blue atoms hangs across a dark virtual room, pulled down at two points by glowing beams." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/graphene-synth.jpg" data-caption="The graphene synthesiser, with the simulated sheet, the simulation controls and the wave being played."><img src="/images/projects/isomorph/graphene-synth-t.jpg" alt="A software window titled GrapheneSynth, with a warped sheet of white dots crossed by a green ring, sliders for temperature, friction and time step, and a wavy line." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/two-users.jpg" data-caption="Two people playing the same graphene sheet in VR. Illustration: Alex Jamieson-Binnie (CC BY-SA)."><img src="/images/projects/isomorph/two-users-t.jpg" alt="Drawing of two orange figures in VR headsets standing in a room on either side of a large honeycomb sheet, one of them pulling on it." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/robot-hud.jpg" data-caption="Controlling a robot arm in VR. Proximity is shown by the red dot, radiation by the coloured bars and load by the dial. Figure from Bremner et al., Frontiers in Virtual Reality, 2022 (CC BY)."><img src="/images/projects/isomorph/robot-hud-t.jpg" alt="A white robot arm in a virtual room with rusty walls, a wooden crate and a black pole, with a red dot, a row of coloured bars and a blue dial at the edges of the view." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/robot-scenes.jpg" data-caption="The two scenes used in the robot teleoperation study. Figure from Bremner et al., Frontiers in Virtual Reality, 2022 (CC BY)."><img src="/images/projects/isomorph/robot-scenes-t.jpg" alt="Two views of a virtual room, each with a white robot arm among crates, poles, cans and a table with white circular targets." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/robot-team.jpg" data-caption="Managing a team of robots in a simulated nuclear facility. The green object has been tagged as radioactive. Figure from Simmons et al., Frontiers in Virtual Reality, 2024 (CC BY)."><img src="/images/projects/isomorph/robot-team-t.jpg" alt="A dark virtual hall with blocky grey objects, one of them coloured bright green, and the word Radiation in green above the hand controller." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/robot-hazards.jpg" data-caption="The simulated nuclear facility from above. The hazards that people listened for are shown as spheres: red for temperature, green for radiation and blue for flammable gas. Figure from Simmons et al., Frontiers in Virtual Reality, 2024 (CC BY)."><img src="/images/projects/isomorph/robot-hazards-t.jpg" alt="A dark floor plan seen from above, with overlapping see-through red, green and blue spheres scattered across the rooms." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/nanotube.jpg" data-caption="The simulated carbon nanotube, a sheet of carbon atoms rolled into a tube."><img src="/images/projects/isomorph/nanotube-t.jpg" alt="A tube of linked hexagons in turquoise on a black background." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/alanine.jpg" data-caption="The 17-alanine molecule. The thick line along its centre is the path that is read out as sound."><img src="/images/projects/isomorph/alanine-t.jpg" alt="A long, thin, gently curving molecule in turquoise, blue and red on a black background." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/spectrogram.jpg" data-caption="One note from the 17-alanine instrument. As the simulation is heated (green line), the sound becomes brighter and noisier."><img src="/images/projects/isomorph/spectrogram-t.jpg" alt="A spectrogram of glowing horizontal bands from 0 to 8192 hertz over 20 seconds, spreading into higher frequencies as a temperature line above it rises to 5500 kelvin and falls again." loading="lazy"></a></li>
+        <li><a href="/images/projects/isomorph/vr-setup.jpg" data-caption="How people share a simulation in VR. Figure from O'Connor et al., Science Advances, 2018 (CC BY 4.0)."><img src="/images/projects/isomorph/vr-setup-t.jpg" alt="Diagram of two rooms linked to a cloud labelled simulation engine. In one, a person in a VR headset guides a small pink molecule towards a large protein; in the other, two people hold a ball-shaped molecule between them. Arrows show atomic positions coming from the cloud and user-applied forces going back." loading="lazy"></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="blush">
+    <div class="wrap">
+      <div class="credits">
+        <div>
+          <h2>Team</h2>
+          <ul class="teamlist">
+            <li>Paul Bremner<span class="role">Robotics, Bristol Robotics Laboratory</span></li>
+            <li><a href="https://josephhyde.co.uk/">Joseph Hyde</a><span class="role">Co-investigator; composition and sound design, Bath Spa University</span></li>
+            <li>Alex Jones<span class="role">Molecular sonification, University of Bristol</span></li>
+            <li><a href="https://people.uwe.ac.uk/Person/VerityMcintosh">Verity McIntosh</a><span class="role">Virtual reality, UWE Bristol</span></li>
+            <li><a href="/people/#tom-mitchell">Tom Mitchell</a><span class="role">Project lead; interactive sound, UWE Bristol</span></li>
+            <li><a href="https://www.linkedin.com/in/mike-o-connor-353493162/">Mike O'Connor</a><span class="role">Molecular simulation in VR, University of Bristol</span></li>
+            <li><a href="https://www.linkedin.com/in/phill-tew-13437138/">Phill Tew</a><span class="role">Virtual environment development</span></li>
+            <li>Mark Wonnacott<span class="role">Molecular simulation in VR, University of Bristol</span></li>
+            <li><a href="https://glow-wacky.com/">David Glowacki</a><span class="role">Chemical physics, University of Bristol</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Collaborators</h2>
+          <ul>
+            <li><a href="https://www.bathspa.ac.uk/"><span class="clogo"><img src="/images/partners/bathspa.png" alt=""></span>Bath Spa University</a></li>
+            <li><a href="https://www.bristolroboticslab.com/"><span class="clogo"><i class="fa-solid fa-robot" aria-hidden="true"></i></span>Bristol Robotics Laboratory</a></li>
+            <li><a href="https://www.bristol.ac.uk/"><span class="clogo"><img src="/images/partners/bristol.png" alt=""></span>University of Bristol</a></li>
+            <li><a href="https://www.uwe.ac.uk/"><span class="clogo"><img src="/images/partners/uwe.png" alt=""></span>UWE Bristol</a></li>
+          </ul>
+        </div>
+        <div class="wide">
+          <h2>Funders</h2>
+          <p style="margin:0 0 16px">Funded by an <a href="https://royalsociety.org/grants/apex-awards/">APEX Award</a> from the three academies, supported by the Leverhulme Trust: Exploring Molecular Data with Immersive Technology: Interactive Sonification in Virtual Reality (APX\R1\180118), 2018–2022.</p>
+          <ul>
+            <li><a href="https://www.thebritishacademy.ac.uk/"><span class="clogo"><img src="/images/partners/british-academy.png" alt=""></span>The British Academy</a></li>
+            <li><a href="https://raeng.org.uk/"><span class="clogo"><img src="/images/partners/raeng.png" alt=""></span>Royal Academy of Engineering</a></li>
+            <li><a href="https://royalsociety.org/"><span class="clogo"><img src="/images/partners/royal-society.png" alt=""></span>The Royal Society</a></li>
+            <li><a href="https://www.leverhulme.ac.uk/"><span class="clogo"><img src="/images/partners/leverhulme.png" alt=""></span>Leverhulme Trust</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="credits">
+        <div>
+          <h2>Find out more</h2>
+          <ul class="morelinks">
+            <li><a href="https://zenodo.org/records/3965510">Sound and video examples</a> (Zenodo)</li>
+            <li><a href="https://gitlab.com/teamaxe/GrapheneSynth">GrapheneSynth software</a> (GitLab)</li>
+            <li><a href="https://royalsociety.org/about-us/what-we-do/industry-engagement/industry-and-innovation-case-studies/creative-futures/tom-mitchell/">Tom Mitchell case study</a> (The Royal Society)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blush">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <!-- Filled from the publications page: every paper tagged data-proj="isomorph" -->
+      <div class="projpubs" data-from="/publications/" data-pick="list" data-items=".srow" data-match='[data-proj~="isomorph"]' data-drop=".shead, .more-btn, .ell" data-reveal=".more" data-keep-headings>
+        <p>See the papers from this project on the <a href="/publications/">publications page</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
