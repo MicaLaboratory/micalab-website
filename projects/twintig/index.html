@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>mica lab: Twintig</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Twintig is a glove-like research platform with 20 motion sensors that captures the movement of the whole hand, made by mica lab and x-io Technologies.">
+<link rel="canonical" href="https://micalab.org/projects/twintig/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mica lab">
+<meta property="og:title" content="Twintig">
+<meta property="og:description" content="Twintig is a glove-like research platform with 20 motion sensors that captures the movement of the whole hand, made by mica lab and x-io Technologies.">
+<meta property="og:url" content="https://micalab.org/projects/twintig/">
+<meta property="og:image" content="https://micalab.org/images/projects/twintig/workbench.jpg">
+<meta property="og:image:alt" content="A laptop filled with rows of small sensor graphs, beside a group of grey model hands on stands, each wired with small black sensors and a coloured cable.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/theme.css?v=24">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<script src="/nav.js"></script>
+<script src="/footer.js"></script>
+<script src="/gallery.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+
+<main id="main">
+  <!-- No .pagewave: the page is too tall for it (see DESIGN.md §4) -->
+
+  <header class="titleband blush">
+    <div class="wrap projhead">
+      <p class="back"><a href="/projects/"><i class="fa fa-arrow-left" aria-hidden="true"></i> Projects</a></p>
+      <div class="projtitle">
+        <div>
+          <h1>Twintig</h1>
+          <p class="sub">A research platform for sensing the whole hand</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="blush" style="padding-top:28px">
+    <div class="wrap">
+      <figure class="video" style="max-width:600px">
+        <div class="frame" style="aspect-ratio:1">
+          <iframe src="https://www.youtube.com/embed/91LRY-CvF30" title="Real-time motion capture of a hand with Twintig (video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <figcaption style="margin-top:8px;font-size:.875rem">Twintig on a jointed model hand. As the fingers are moved, the kinematic model on the screen follows in real time. Video by x-io Technologies.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+        <p class="lede-big">Twintig is a glove-like device that senses the movement of the whole hand. It is a research platform, and the hardware that underpins our <a href="/projects/outside-in/">Outside Interactions</a> project.</p>
+        <p>Twintig is still being developed, and this page will grow with it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" class="blush">
+    <div class="wrap">
+      <div class="prose">
+        <h2 style="margin-top:0">Twenty sensors</h2>
+        <p>Twintig has 20 tiny motion sensors, called inertial measurement units (IMUs). There is one on the back of the hand, three on the thumb and four along each finger, so every moving segment of the hand has its own. Together they track 30 degrees of freedom: the separate ways in which the joints of the hand can bend and turn.</p>
+        <p>To our knowledge, this makes Twintig the most capable hand-sensing glove available today, and places it at the limit of what current inertial sensing technology allows.</p>
+        <figure class="leadimg">
+          <img src="/images/projects/twintig/workbench.jpg" alt="A laptop filled with rows of small sensor graphs, beside a group of grey model hands on stands, each wired with small black sensors and a coloured cable.">
+          <figcaption>Several Twintigs on model hands, with readings from all of their sensors on the laptop.</figcaption>
+        </figure>
+        <h2 style="margin-top:36px">A platform for research</h2>
+        <p>Outside Interactions moves sensing technology off the musical instrument and onto the body, so that an instrument can be any shape, size or material. That depends on sensing the hand in fine detail: its shape, its movement, and what happens when it touches something.</p>
+        <p>Twintig is designed to support many different applications. In one early experiment, we sampled the sensor on the back of the hand at about 32 kHz, and trained a machine learning model on these readings to tell different gestures apart.</p>
+        <p>Twintig is made with x-io Technologies, and the <a href="https://github.com/xioTechnologies/Twintig-Carpus">hardware designs</a> and <a href="https://github.com/xioTechnologies/Twintig-Firmware">firmware</a> are on GitHub.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <!-- Thumbnails (-t.jpg, 480px square) open the full image in a lightbox (gallery.js).
+           The /projects/ page copies this list (data-preview="gallery"). -->
+      <ul class="gallery" data-preview="gallery">
+        <li><a href="/images/projects/twintig/hands.jpg" data-caption="Twintigs on model hands, with a strip of sensors along each finger."><img src="/images/projects/twintig/hands-t.jpg" alt="Grey jointed model hands on black stands, with thin black strips of sensors running along the fingers to a small circuit board at each wrist." loading="lazy"></a></li>
+        <li><a href="/images/projects/twintig/workbench.jpg" data-caption="Several Twintigs on model hands, with readings from all of their sensors on the laptop."><img src="/images/projects/twintig/workbench-t.jpg" alt="A laptop filled with rows of small sensor graphs, beside a group of grey model hands on stands, each wired with small black sensors and a coloured cable." loading="lazy"></a></li>
+        <li><a href="/images/projects/twintig/mocap.jpg" data-caption="Capturing the pose of a model hand in real time. Still from the video by x-io Technologies."><img src="/images/projects/twintig/mocap-t.jpg" alt="A person bends the fingers of a grey model hand fitted with small glowing purple sensors, while a kinematic model of the hand, drawn as lines on the screen behind, takes the same pose." loading="lazy"></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="blush">
+    <div class="wrap">
+      <div class="credits">
+        <div>
+          <h2>Team</h2>
+          <ul class="teamlist">
+            <li><a href="/people/#seb-madgwick">Seb Madgwick</a><span class="role">x-io Technologies</span></li>
+            <li><a href="/people/#tom-mitchell">Tom Mitchell</a><span class="role">UWE Bristol</span></li>
+            <li><a href="/people/#dom-potts">Dom Potts</a><span class="role">UWE Bristol</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Collaborators and funder</h2>
+          <ul>
+            <li><a href="https://x-io.co.uk/"><span class="clogo"><img src="/images/partners/xio.png" alt=""></span>x-io Technologies</a></li>
+            <li><a href="https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/"><span class="clogo"><img src="/images/partners/ukri.jpeg" alt=""></span>UKRI Future Leaders Fellowship</a><span class="grant">Grant MR/X036103/1</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Find out more</h2>
+          <ul class="morelinks">
+            <li><a href="/projects/outside-in/">Outside Interactions</a>, the project that Twintig is part of</li>
+            <li><a href="https://github.com/tommymitch/twintig-interaction-classification">Gesture recognition with Twintig</a> (GitHub)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
