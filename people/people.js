@@ -59,7 +59,14 @@ document.addEventListener('DOMContentLoaded', function () {
     const hit = e.target.closest('.pbtn, .people > div[id] > b');
     if (!hit || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
-    show(hit.closest('div[id]'));
+    const card = hit.closest('div[id]');
+    show(card);
+    // Closing puts focus back on the portrait. Show the focus ring there only for
+    // keyboard users (a click made with the keyboard has detail 0).
+    card.querySelector('.pbtn').classList.toggle('quiet', e.detail > 0);
+  });
+  grid.addEventListener('focusout', function (e) {
+    if (!dlg.open) e.target.classList.remove('quiet');
   });
   dlg.querySelector('.pop-close').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); }); // the backdrop

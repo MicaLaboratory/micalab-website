@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/css/theme.css?v=23">
+<link rel="stylesheet" href="/css/theme.css?v=24">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,6 +63,19 @@
       <div class="prose">
         <p class="lede-big">Isomorph explored how sonification, the use of sound to convey information, can help people make sense of complex data in immersive virtual reality. It was developed through two applications: molecular simulation and robot teleoperation.</p>
       </div>
+      <div class="prose" id="molecular-synth">
+        <h2>Molecular instruments</h2>
+        <p>What would a molecule sound like if you could play it? Isomorph created a set of molecular instruments, which turn the vibrations of molecules into sound. We are still developing the idea in <a href="https://github.com/tommymitch/MolecularSynth">Molecular Synth</a>, a software instrument that you play from a keyboard.</p>
+      </div>
+      <figure class="leadimg" style="margin:28px auto">
+        <img src="/images/projects/isomorph/molecular-synth.jpg" alt="The Molecular Synth window: a cone-shaped shell of linked balls, mostly grey with pink and green areas where it is vibrating, above a row of coloured dials and a piano keyboard.">
+        <figcaption>Molecular Synth playing the HIV capsid, the shell that protects the virus's genetic material. Pink and green show opposite directions of movement.</figcaption>
+      </figure>
+      <div class="prose">
+        <p>There are 30 structures to play, including DNA, insulin, graphene, ice, serotonin and parts of the HIV and COVID viruses. You can also load your own from the <a href="https://www.rcsb.org/">Protein Data Bank</a>, a public library of molecules. Each one has its own sound, worked out from its structure.</p>
+        <p>You can strike a molecule, bow it or excite it with a burst of noise, and choose which atoms to hit and which to listen to. As a note rings, a moving picture shows the vibration spreading from atom to atom. There are three ways of turning the same molecule into sound, and a control that loosens the bonds holding its folds together, which changes how it rings.</p>
+        <p>Molecular Synth is by Tom Mitchell, and builds on prototypes made by Harri Renney during the project. It can be built as an app or as a plug-in for music software, and the <a href="https://github.com/tommymitch/MolecularSynth">code is on GitHub</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -75,13 +88,12 @@
           <img src="/images/projects/isomorph/graphene-vr.jpg" alt="A grey honeycomb sheet of atoms in a dark virtual space, with a hexagonal ring of atoms picked out in blue and a hand controller pulling one atom out of place.">
           <figcaption>Pulling on a sheet of graphene in VR. The blue ring is the path of atoms that is read out as sound.</figcaption>
         </figure>
-        <p>The first application was molecular simulation. Scientists increasingly rely on computer models to observe, understand and make predictions about the microscopic world, where atoms and molecules are in constant motion. Can these microscopic vibrations be converted into sound, and what would they sound like? To find out, the team adapted techniques normally used to simulate acoustic instruments, and created "molecular musical instruments" from graphene, a carbon nanotube and a small, string-like molecule called 17-alanine. Each one traces a path through the atoms of a simulated molecule and turns their movement into a sound wave. Plucking, heating or pulling on the molecule changes its motion, and so its sound. The instruments can be played from a keyboard, inside music software, or by reaching into the simulation in VR.</p>
+        <p>The first application was molecular simulation. Scientists increasingly rely on computer models to observe, understand and make predictions about the microscopic world, where atoms and molecules are in constant motion. Can these microscopic vibrations be converted into sound, and what would they sound like? To find out, the team adapted techniques normally used to simulate acoustic instruments, and created "molecular musical instruments" from graphene, a carbon nanotube and a small, string-like molecule called 17-alanine. Each one traces a path through the atoms of a simulated molecule and turns their movement into a sound wave. Plucking, heating or pulling on the molecule changes its motion, and so its sound. The instruments can be played from a keyboard, inside music software, or by reaching into the simulation in VR. This work continues in <a href="#molecular-synth">Molecular Synth</a>.</p>
         <p>To explore the aesthetic properties of the method, Joseph Hyde composed a short piece of music with the graphene instrument. All of its sounds, from the slowly evolving drones to the percussion, originate from the simulated sheet of atoms.</p>
         <figure class="leadimg">
           <iframe width="100%" height="166" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F867845803&amp;color=%23b5475f&amp;show_artwork=true" title="Graphene Music by Joseph Hyde (audio, SoundCloud)" allow="encrypted-media" loading="lazy" style="border:0;border-radius:12px"></iframe>
           <figcaption><a href="https://soundcloud.com/user-688116459/mol-mus-instruments-graphene-music">Graphene Music</a> by Joseph Hyde (audio).</figcaption>
         </figure>
-        <p>The idea lives on in <a href="https://github.com/tommymitch/MolecularSynth">Molecular Synth</a>, software for playing molecules, from buckyballs to proteins, as musical instruments. It builds on prototypes by Harri Renney and offers three ways of sounding the same molecule, with a moving picture of its vibrations. It runs as an app or as a plug-in inside music software.</p>
         <p>The second application was robot teleoperation, developed with the Bristol Robotics Laboratory and with advice from operators at Sellafield. In nuclear decommissioning, VR can give people a more intuitive way to control robots in hazardous places, but they have to attend to many streams of information at once. Working with a professional sound designer, the team created sounds for three of the most important: radiation, how close the robot is to an obstacle, and the load on its arm.</p>
         <figure class="leadimg" style="max-width:640px">
           <img src="/images/projects/isomorph/robot-hud.jpg" alt="A white robot arm in a virtual room with rusty walls, a wooden crate and a black pole, with a red dot, a row of coloured bars and a blue dial at the edges of the view.">
@@ -100,6 +112,7 @@
       <!-- Thumbnails (-t.jpg, 480px square) open the full image in a lightbox (gallery.js).
            The /projects/ page copies this list (data-preview="gallery"). -->
       <ul class="gallery" data-preview="gallery">
+        <li><a href="/images/projects/isomorph/molecular-synth.jpg" data-caption="Molecular Synth playing the HIV capsid, the shell that protects the virus's genetic material. Pink and green show opposite directions of movement."><img src="/images/projects/isomorph/molecular-synth-t.jpg" alt="The Molecular Synth window: a cone-shaped shell of linked balls, mostly grey with pink and green areas where it is vibrating, above a row of coloured dials and a piano keyboard." loading="lazy"></a></li>
         <li><a href="/images/projects/isomorph/graphene-vr.jpg" data-caption="Pulling on a sheet of graphene in VR. The blue ring is the path of atoms that is read out as sound."><img src="/images/projects/isomorph/graphene-vr-t.jpg" alt="A grey honeycomb sheet of atoms in a dark virtual space, with a hexagonal ring of atoms picked out in blue and a hand controller pulling one atom out of place." loading="lazy"></a></li>
         <li><a href="/images/projects/isomorph/vr-alanine-1.jpg" data-caption="Playing the 17-alanine molecule in VR. Still from the video by Alex Jones (CC BY 4.0)."><img src="/images/projects/isomorph/vr-alanine-1-t.jpg" alt="A long chain of grey, white, red and blue atoms hangs across a dark virtual room, pulled down at two points by glowing beams." loading="lazy"></a></li>
         <li><a href="/images/projects/isomorph/graphene-synth.jpg" data-caption="The graphene synthesiser, with the simulated sheet, the simulation controls and the wave being played."><img src="/images/projects/isomorph/graphene-synth-t.jpg" alt="A software window titled GrapheneSynth, with a warped sheet of white dots crossed by a green ring, sliders for temperature, friction and time step, and a wavy line." loading="lazy"></a></li>

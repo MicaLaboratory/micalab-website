@@ -205,7 +205,7 @@ section.above { z-index: 1; }
 .people .pbtn:hover .disc, .people > div[id]:has(> b:hover) .disc { background: var(--rose); }
 .people .pbtn:hover + b, .people > div[id] > b:hover { color: var(--rose); }
 .people .pbtn:focus-visible { outline: none; }
-.people .pbtn:focus-visible .disc { outline: 3px solid var(--charcoal); outline-offset: 3px; }
+.people .pbtn:focus-visible:not(.quiet) .disc { outline: 3px solid var(--charcoal); outline-offset: 3px; }
 /* Bios and links are read from here. Hidden with CSS, not the hidden attribute,
    so tools that read the raw HTML (search engines, link checkers) still see them. */
 .pbio { display: none; }
