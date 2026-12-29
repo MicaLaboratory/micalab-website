@@ -1,15 +1,12 @@
-// People drawer. Resting the mouse on a portrait (or tapping, clicking or tabbing to it)
-// opens a drawer under that row with the person's photo, role, bio and links, read
-// from the hidden .pbio inside their card. Along a row only the content swaps; on
-// another row the page scrolls to keep the person under the mouse. Everyone else is
-// tinted while it's open. It closes when the mouse leaves the team, or with ✕,
-// Escape or a click elsewhere. /people/#their-id opens a person's drawer.
+// People pop-ups. Clicking a portrait or name opens a pop-up with the person's photo,
+// role, bio and links, read from the hidden .pbio inside their card. The same links
+// also show as icons under each name. /people/#their-id opens that person's pop-up.
 document.addEventListener('DOMContentLoaded', function () {
   const grid = document.querySelector('.people[data-preview="team"]');
-  if (!grid) return;
-  const HOVER_OPEN = 60, HOVER_SWITCH = 40, LEAVE_CLOSE = 350; // ms
+  const dlg = document.querySelector('.pop.person');
+  if (!grid || !dlg) return;
+  const body = dlg.querySelector('.pop-body');
   const cards = [...grid.querySelectorAll(':scope > div[id]')];
-  let open = null, hoverT, leaveT;
 
   // Link icons, chosen from the address (email first, as UWE addresses also match uwe.ac.uk)
   const KINDS = [
@@ -22,111 +19,57 @@ document.addEventListener('DOMContentLoaded', function () {
     [/vimeo\.com/, 'fa-brands fa-vimeo-v'],
   ];
   const iconFor = href => (KINDS.find(([re]) => re.test(href)) || [0, 'fa-solid fa-globe'])[1];
+  const nameOf = card => card.querySelector('b').textContent;
 
-  function content(card) {
-    const name = card.querySelector('b').textContent;
-    const bio = card.querySelector('.pbio');
-    // A fuller role line for the drawer (p.prole in .pbio), or the card's own
-    const role = (bio.querySelector('.prole') || card.querySelector('span')).cloneNode(true);
-    role.querySelectorAll('br').forEach(br => br.replaceWith(' '));
-    const paras = [...bio.querySelectorAll('p:not(.prole)')].map(p => p.outerHTML).join('');
-    const links = [...bio.querySelectorAll('.plinks a')].map(a => {
-      const label = a.textContent.trim();
-      return `<a href="${a.getAttribute('href')}" title="${label}" aria-label="${name}: ${label}"><i class="${iconFor(a.getAttribute('href'))}" aria-hidden="true"></i></a>`;
+  // The person's links: icons only (under the name) or with their labels (in the pop-up)
+  function links(card, labelled) {
+    const items = [...card.querySelectorAll('.pbio .plinks a')].map(a => {
+      const href = a.getAttribute('href'), label = a.textContent.trim();
+      const icon = `<i class="${iconFor(href)}" aria-hidden="true"></i>`;
+      return labelled
+        ? `<li><a href="${href}">${icon}${label}</a></li>`
+        : `<li><a href="${href}" title="${label}" aria-label="${nameOf(card)}: ${label}">${icon}</a></li>`;
     }).join('');
-    const img = card.querySelector('img');
-    return `<div class="dcontent"><img src="${img.getAttribute('src')}" alt="">
-      <div class="dbio"><h2>${name}</h2><p class="drole">${role.innerHTML}</p>${paras}
-      ${links ? `<div class="dlinks">${links}</div>` : ''}</div></div>`;
-  }
-
-  function mark(card) {
-    cards.forEach(c => {
-      c.classList.toggle('on', c === card);
-      c.querySelector('.pbtn').setAttribute('aria-expanded', c === card ? 'true' : 'false');
-    });
-    grid.classList.toggle('picking', !!card);
-  }
-
-  function close() {
-    clearTimeout(hoverT);
-    grid.querySelector('.drawer')?.remove();
-    if (open) history.replaceState(null, '', location.pathname + location.search);
-    open = null; mark(null);
+    return items && `<ul class="${labelled ? 'plabels' : 'picons'}">${items}</ul>`;
   }
 
   function show(card) {
-    clearTimeout(hoverT);
-    if (card === open) return;
-    let d = grid.querySelector('.drawer');
-    const all = [...grid.children].filter(c => !c.classList.contains('drawer'));
-    const row = all.filter(c => c.offsetTop === card.offsetTop);
-    const g = grid.getBoundingClientRect(), r = card.getBoundingClientRect();
-    const x = (r.left + r.width / 2 - g.left) + 'px'; // the notch points here
-
-    if (d && open && row.includes(open)) {
-      // Same row: swap the content in place; the height eases to fit
-      const box = d.querySelector('.din'), h0 = box.offsetHeight;
-      box.querySelector('.dcontent').outerHTML = content(card);
-      const h1 = box.offsetHeight;
-      box.animate([{ height: h0 + 'px' }, { height: h1 + 'px' }], { duration: 160, easing: 'cubic-bezier(.2,.8,.2,1)' });
-      box.querySelector('.dcontent').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 120 });
-    } else {
-      // Another row: move the drawer, then scroll so the person stays under the mouse
-      const before = r.top;
-      d?.remove();
-      d = document.createElement('div');
-      d.className = 'drawer';
-      d.id = 'people-drawer';
-      d.style.setProperty('--x', x);
-      d.innerHTML = `<span class="notch"></span><div class="din">${content(card)}<button class="dclose" type="button" aria-label="Close"><i class="fa fa-xmark" aria-hidden="true"></i></button></div>`;
-      row[row.length - 1].after(d);
-      const after = card.getBoundingClientRect().top;
-      if (after !== before) window.scrollBy({ top: after - before, behavior: 'instant' });
-      d.querySelector('.din').animate([{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 150, easing: 'ease-out' });
-      d.querySelector('.dclose').addEventListener('click', function () {
-        const c = open; close(); c?.querySelector('.pbtn').focus();
-      });
-    }
-    d.style.setProperty('--x', x); // along a row, the notch slides across
-    open = card; mark(card);
+    const bio = card.querySelector('.pbio');
+    // A fuller role line for the pop-up (p.prole in .pbio), or the card's own
+    const role = (bio.querySelector('.prole') || card.querySelector('span')).cloneNode(true);
+    role.querySelectorAll('br').forEach(br => br.replaceWith(' '));
+    const paras = [...bio.querySelectorAll('p:not(.prole)')].map(p => p.outerHTML).join('');
+    body.innerHTML = `<div class="pcard"><img src="${card.querySelector('img').getAttribute('src')}" alt="">
+      <div><h2>${nameOf(card)}</h2><p class="prole">${role.innerHTML}</p>${paras}${links(card, true)}</div></div>`;
+    dlg.setAttribute('aria-label', nameOf(card));
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
     history.replaceState(null, '', '#' + card.id);
   }
 
-  cards.forEach(c => c.querySelector('.pbtn').setAttribute('aria-controls', 'people-drawer'));
-
-  // Hover: a short pause before opening, so passing over doesn't trigger it
-  grid.addEventListener('pointerover', function (e) {
-    if (e.pointerType !== 'mouse') return;
-    clearTimeout(leaveT);
-    const card = cards.find(c => c.contains(e.target)); // not the drawer, which sits among them
-    clearTimeout(hoverT);
-    if (card && card !== open) hoverT = setTimeout(() => show(card), open ? HOVER_SWITCH : HOVER_OPEN);
-  });
-  grid.addEventListener('pointerleave', function (e) {
-    if (e.pointerType !== 'mouse') return;
-    clearTimeout(hoverT);
-    leaveT = setTimeout(close, LEAVE_CLOSE);
+  cards.forEach(card => {
+    const btn = card.querySelector('.pbtn');
+    btn.setAttribute('aria-haspopup', 'dialog');
+    btn.setAttribute('aria-label', 'About ' + nameOf(card));
+    card.querySelector('.pbio').insertAdjacentHTML('beforebegin', links(card, false));
   });
 
-  // Click and tap (the portrait is also a link to /people/#id, for the landing page)
+  // The portrait is also a link to /people/#id, for the landing page
   grid.addEventListener('click', function (e) {
     const hit = e.target.closest('.pbtn, .people > div[id] > b');
-    if (!hit) return;
+    if (!hit || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
-    const card = cards.find(c => c.contains(hit));
-    if (card === open && e.pointerType !== 'mouse') close(); else show(card);
+    show(hit.closest('div[id]'));
   });
-  grid.addEventListener('focusin', function (e) {
-    if (e.target.matches('.pbtn:focus-visible')) show(e.target.closest('div[id]'));
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && open) { const c = open; close(); c.querySelector('.pbtn').focus(); }
-  });
-  document.addEventListener('click', function (e) { if (open && !grid.contains(e.target)) close(); });
-  window.addEventListener('resize', function () { if (open) { const c = open; close(); show(c); } });
+  dlg.querySelector('.pop-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); }); // the backdrop
+  dlg.addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
 
   // /people/#their-id
-  const start = location.hash && cards.find(c => '#' + c.id === location.hash);
-  if (start) show(start);
+  function fromHash() {
+    const card = location.hash && cards.find(c => '#' + c.id === location.hash);
+    if (card) show(card);
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
 });
