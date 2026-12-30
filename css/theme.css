@@ -536,3 +536,18 @@ html:has(.lightbox[open]) { overflow: hidden; }
 
 /* Small "In memory of" line at the foot of a project page (Transmission) */
 .memorial { text-align: center; font-size: 14px; margin: 40px 0 0; }
+
+/* ---------- Software ---------- */
+/* Each program: a picture (or an icon panel, .swicon) beside its name, text and links */
+.sw { display: grid; grid-template-columns: 400px 1fr; gap: 24px 40px; align-items: start; }
+.sw h2, .sw h3 { text-align: left; margin-bottom: .4em; }
+.sw h3 { font-size: 1.5rem; font-weight: 400; } /* h2s copied to the landing page become h3s */
+.pvclip .sw + .sw { margin-top: 40px; }
+.sw p { margin: 0 0 .8em; }
+.sw .swpic { display: block; width: 100%; height: auto; border-radius: 12px; }
+.sw .swicon {
+  display: grid; place-items: center; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid var(--line);
+  background: linear-gradient(135deg, rgba(245, 196, 196, .2), rgba(245, 196, 196, .6)), #fff; color: var(--charcoal); font-size: 3.4rem;
+}
+.sw .wip { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 2px 12px; border: 1px solid var(--rose); border-radius: 999px; color: var(--rose); font-size: 14px; }
+@media (max-width: 900px) { .sw { grid-template-columns: 1fr; } .sw .swmedia { max-width: 480px; } }

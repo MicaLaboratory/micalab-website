@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>mica lab: Software</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Software from mica lab for music and creative technology: WebcamPoseToOsc, Molecular Synth, Glover, oscpp and Slink.">
+<link rel="canonical" href="https://micalab.org/software/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mica lab">
+<meta property="og:title" content="Software">
+<meta property="og:description" content="Software from mica lab for music and creative technology: WebcamPoseToOsc, Molecular Synth, Glover, oscpp and Slink.">
+<meta property="og:url" content="https://micalab.org/software/">
+<meta property="og:image" content="https://micalab.org/images/share.jpg">
+<meta property="og:image:alt" content="mica lab: music interaction and computational arts, UWE Bristol">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/theme.css?v=25">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<script src="/nav.js"></script>
+<script src="/footer.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+
+<main id="main">
+  <!-- No .pagewave: the page is too tall for it (see DESIGN.md §4) -->
+
+  <header class="titleband blush" style="padding-bottom:28px">
+    <div class="wrap">
+      <h1>Software</h1>
+      <p class="sub">Apps, instruments and code libraries from the lab and its collaborators</p>
+    </div>
+  </header>
+
+  <!-- One section per program: a picture, or an icon panel (.swicon) until there is one.
+       The landing page copies the ones marked data-preview. -->
+  <section id="webcam-pose-to-osc">
+    <div class="wrap sw" data-preview="webcam-pose-to-osc">
+      <div class="swmedia">
+        <!-- People who ask their device for less motion get a still instead of the GIF -->
+        <picture>
+          <source srcset="/images/projects/webcam-pose-to-osc/app.jpg" media="(prefers-reduced-motion: reduce)">
+          <img class="swpic" src="/images/projects/webcam-pose-to-osc/demo.gif" width="640" height="428" alt="The app's window, showing Tom Mitchell waving, making fists and pulling faces. Lines and dots drawn over the hands, arms, shoulders and face follow every movement.">
+        </picture>
+      </div>
+      <div>
+        <h2>WebcamPoseToOsc</h2>
+        <p>An open-source app that turns an ordinary webcam into a motion tracker for music and art. It follows your hands, body and face, and sends their movements to other creative software using Open Sound Control (OSC).</p>
+        <p>It comes with <a href="https://github.com/tommymitch/WebcamPoseToOsc/tree/HEAD/examples">examples</a> for Max, Pure Data, SuperCollider, Processing and Python. With them you can play a theremin with your fingertip, trigger drums with gestures, or control Ableton Live and other music software using MIDI.</p>
+        <p>There isn't a ready-made download yet, so for now you build it from the code. It runs on a Mac, and the Windows version hasn't been tested yet. The app grew out of the <a href="/projects/expanded-performance/">Expanded Performance</a> fellowship.</p>
+        <p><a class="btn" href="https://github.com/tommymitch/WebcamPoseToOsc"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub<span class="sr-only">: WebcamPoseToOsc</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="molecular-synth" class="blush">
+    <div class="wrap sw" data-preview="molecular-synth">
+      <div class="swmedia">
+        <img class="swpic" src="/images/projects/isomorph/molecular-synth.jpg" alt="The Molecular Synth window: a cone-shaped shell of linked balls, mostly grey with pink and green areas where it is vibrating, above a row of coloured dials and a piano keyboard.">
+      </div>
+      <div>
+        <h2>Molecular Synth</h2>
+        <p>A software instrument and plug-in that turns the vibrations of molecules into sound. There are 30 structures to play, including DNA, graphene and ice, and you can load your own from the Protein Data Bank, a public library of molecules.</p>
+        <p>You can strike a molecule, bow it or excite it with a burst of noise, while a moving picture shows the vibration spreading from atom to atom. You can use it as an app of its own, or as a plug-in (AU or VST3) inside your music software.</p>
+        <p>Molecular Synth is by Tom Mitchell, and builds on prototypes made by Harri Renney during the <a href="/projects/isomorph/#molecular-synth">Isomorph</a> project.</p>
+        <p><a class="btn" href="https://github.com/tommymitch/MolecularSynth"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub<span class="sr-only">: MolecularSynth</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="glover">
+    <div class="wrap sw">
+      <div class="swmedia">
+        <img class="swpic" src="/images/projects/remote-ctrl/glover.jpg" alt="Over the shoulder of a person in black MiMU Gloves typing on a laptop, which shows a list of hand postures joined by lines to controls; a MiMU glove case sits beside it.">
+        <p style="margin-top:8px;font-size:.875rem">Setting up hand postures in Glover. Photo: Eric Aydin-Barberini.</p>
+      </div>
+      <div>
+        <h2>Glover</h2>
+        <p>Glover is software for composing and performing music with movement. You choose what each gesture does, and Glover sends it to your music software using MIDI or OSC. It can also learn to recognise your own gestures.</p>
+        <p>It was created by MiMU for the <a href="/projects/mimu/">MiMU Gloves</a>, and co-developed by Tom Mitchell. It also works with other devices, including iPhones, the Leap Motion hand tracker and the micro:bit. Glover is sold by MiMU for Mac and Windows, with a free trial.</p>
+        <p><a class="btn" href="https://mimugloves.com/glover/">Glover on the MiMU website</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="oscpp" class="blush">
+    <div class="wrap sw">
+      <div class="swmedia">
+        <div class="swicon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+      </div>
+      <div>
+        <h2>oscpp</h2>
+        <p>A C++ library for programmers who want to add OSC to their own software or devices. It reads and writes OSC messages, and sends and receives them over a network (UDP) or a serial cable. It is tested on macOS, Windows and Linux.</p>
+        <p>It includes <code>osctool</code>, a small program that shows the messages arriving from a device and sends the ones you type.</p>
+        <p>oscpp was originally written by Tom Mitchell and Adam Stark for the <a href="/projects/mimu/">MiMU Gloves</a>, and was inspired by Seb Madgwick's <a href="https://github.com/xioTechnologies/OSC99">OSC99</a>.</p>
+        <p><a class="btn" href="https://github.com/tommymitch/oscpp"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub<span class="sr-only">: oscpp</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="slink">
+    <div class="wrap sw">
+      <div class="swmedia">
+        <div class="swicon" aria-hidden="true"><i class="fa-solid fa-wave-square"></i></div>
+      </div>
+      <div>
+        <h2>Slink <span class="wip">Work in progress</span></h2>
+        <p>A software instrument that makes its sound from a simulated web of weights and springs. Playing a note strikes the web. As the web ripples and settles, Slink reads its changing shape over and over to make the tone, a technique called scanned synthesis.</p>
+        <p>Slink is still being developed. It can be built as an app or as a VST3 plug-in for music software.</p>
+        <p><a class="btn" href="https://github.com/tommymitch/slink"><i class="fa-brands fa-github" aria-hidden="true"></i> Code on GitHub<span class="sr-only">: slink</span></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>

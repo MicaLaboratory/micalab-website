@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <button class="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><i class="fa fa-bars" aria-hidden="true"></i></button>
         <ul id="nav-links">
           <li><a href="/projects/">Projects</a></li>
+          <li><a href="/software/">Software</a></li>
           <li><a href="/people/">People</a></li>
           <li><a href="/publications/">Publications</a></li>
           <li><a href="/contact/">Contact</a></li>

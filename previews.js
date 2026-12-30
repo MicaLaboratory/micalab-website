@@ -6,7 +6,8 @@
 //   data-limit="3" keeps only the first 3, and
 //   data-first="selector" moves the matching items to the top;
 // data-drop=".x, .y" removes elements from the copy;
-// data-reveal=".x" un-hides elements in the copy.
+// data-reveal=".x" un-hides elements in the copy;
+// data-still shows the still image from a <picture> instead of its animation.
 // If loading fails, the fallback text already inside the div stays.
 // fillPreviews(root) fills every data-from box inside root, including boxes
 // that arrive inside a copy.
@@ -43,6 +44,11 @@
         const el = document.importNode(src, true);
         el.removeAttribute('data-preview');
         el.classList.remove('wrap'); // the receiving section already has its own .wrap
+        if ('still' in box.dataset) el.querySelectorAll('picture').forEach(function (p) {
+          const img = p.querySelector('img');
+          img.src = p.querySelector('source').getAttribute('srcset');
+          p.replaceWith(img);
+        });
         frag.appendChild(el);
       });
       if (!frag.childNodes.length) return;
