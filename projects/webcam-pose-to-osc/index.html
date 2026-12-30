@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>mica lab: WebcamPoseToOsc</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WebcamPoseToOsc is an open-source app that tracks your hands, body and face with a webcam, for controlling music, visuals and other creative software.">
+<link rel="canonical" href="https://micalab.org/projects/webcam-pose-to-osc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mica lab">
+<meta property="og:title" content="WebcamPoseToOsc">
+<meta property="og:description" content="WebcamPoseToOsc is an open-source app that tracks your hands, body and face with a webcam, for controlling music, visuals and other creative software.">
+<meta property="og:url" content="https://micalab.org/projects/webcam-pose-to-osc/">
+<meta property="og:image" content="https://micalab.org/images/projects/webcam-pose-to-osc/app.jpg">
+<meta property="og:image:alt" content="The app's window, showing Tom Mitchell with both hands raised and mouth wide open, with lines and dots drawn over the hands, face and shoulders.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/theme.css?v=24">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<script src="/nav.js"></script>
+<script src="/footer.js"></script>
+<script src="/previews.js"></script>
+<script src="/gallery.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-nav"></div>
+
+<main id="main">
+  <!-- No .pagewave: the page is too tall for it (see DESIGN.md §4) -->
+
+  <header class="titleband blush">
+    <div class="wrap projhead">
+      <p class="back"><a href="/projects/"><i class="fa fa-arrow-left" aria-hidden="true"></i> Projects</a></p>
+      <div class="projtitle">
+        <div>
+          <h1>WebcamPoseToOsc</h1>
+          <p class="sub">Play music and visuals with your hands, body and face</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="blush" style="padding-top:28px">
+    <div class="wrap">
+      <!-- People who ask their device for less motion get a still instead of the GIF -->
+      <figure class="leadimg" style="max-width:640px">
+        <picture>
+          <source srcset="/images/projects/webcam-pose-to-osc/app.jpg" media="(prefers-reduced-motion: reduce)">
+          <img src="/images/projects/webcam-pose-to-osc/demo.gif" width="640" height="428" style="height:auto" alt="The app's window, showing Tom Mitchell waving, making fists and pulling faces. Lines and dots drawn over the hands, arms, shoulders and face follow every movement.">
+        </picture>
+        <figcaption>The app following Tom Mitchell's hands, shoulders, arms and face, and naming gestures such as an open palm.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="prose">
+        <p class="lede-big">WebcamPoseToOsc is an open-source app that turns an ordinary webcam into a motion tracker for music and art. It follows your hands, body and face, and sends their movements to other creative software using Open Sound Control (OSC).</p>
+        <p>There is nothing to wear and no special camera to buy. The video never leaves your computer.</p>
+        <p><a class="btn" href="https://github.com/tommymitch/WebcamPoseToOsc"><i class="fa-brands fa-github" aria-hidden="true"></i> See the code on GitHub</a></p>
+        <p>There isn't a ready-made download yet, so for now you build the app from its source code. The instructions are on GitHub. It runs on a Mac, and the Windows version hasn't been tested yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="more" class="blush">
+    <div class="wrap">
+      <div class="prose">
+        <h2 style="margin-top:0">What it tracks</h2>
+        <ul>
+          <li><strong>Hands:</strong> 21 points on each hand, and seven gestures, including a closed fist, an open palm and a thumbs up.</li>
+          <li><strong>Body:</strong> 33 points from head to toe.</li>
+          <li><strong>Face:</strong> 478 points, and 52 measures of expression, such as how much you are smiling or how far your jaw is open.</li>
+        </ul>
+        <p>You can switch each kind of tracking on or off while the app runs. You can also choose exactly what is sent, down to a single fingertip.</p>
+        <h2>What you can do with it</h2>
+        <p>OSC is a communications protocol that a lot of music and creative software already supports. The app comes with <a href="https://github.com/tommymitch/WebcamPoseToOsc/tree/HEAD/examples">examples</a> for Max, Pure Data, SuperCollider, Processing and Python. With them you can:</p>
+        <ul>
+          <li>play a theremin with the tip of your finger</li>
+          <li>add vibrato with a smile, and trigger drum sounds with gestures</li>
+          <li>control Ableton Live and other music software, by turning movements into MIDI</li>
+          <li>record a performance and play it back later, without the camera.</li>
+        </ul>
+        <h2 id="gulf">On stage: <em>Gulf</em></h2>
+        <p>The research behind the app has already been used in concert. <em>Gulf</em> (2025), composed by <a href="https://www.rylangleave.com/">Rylan Gleave</a> and performed by Zubin Kanga, is a piece for solo piano and live electronics. A camera on the piano faces the pianist, who lifts their hands from the keys to shape the electronic sound with gestures.</p>
+        <p><em>Gulf</em> was commissioned by Zubin for <a href="https://www.cyborgsoloists.com/">Cyborg Soloists</a>, Zubin's own research project at Royal Holloway, University of London. Tom contributed the technology, linking MediaPipe's webcam tracking to Glover, the software made for the MiMU Gloves, so that the pianist could play with gestures without wearing gloves. The piece was part of the music programme at <a href="https://nime.org/proc_music/nime2026_music_45/">NIME 2026</a> in London.</p>
+        <figure class="video">
+          <div class="frame"><iframe src="https://www.youtube.com/embed/vhQa5uy12XE" title="Gulf by Rylan Gleave, performed by Zubin Kanga (video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+          <figcaption style="margin-top:8px;font-size:.875rem">Zubin Kanga performing <em>Gulf</em> at the Lemon Tree, Aberdeen, as part of Sound Festival, 31 October 2025. Video by Broaden Films, audio recording by Jack Jordan.</figcaption>
+        </figure>
+        <h2 style="margin-top:36px">Where it came from</h2>
+        <p>The app grew out of Tom Mitchell's fellowship with <a href="https://bristolbathcreative.org/">Bristol+Bath Creative R+D</a>, a programme funded by the Arts and Humanities Research Council (AHRC). Tom was one of the fellows in <a href="https://bristolbathcreative.org/activities/expanded-performance">Expanded Performance</a>, a strand that explored liveness and togetherness in theatre and live music through new technology.</p>
+        <p>Tom had worked for years on the <a href="/projects/mimu/">MiMU Gloves</a>, which sense the hands with wearable technology. Gloves suit a performance, where they become part of the costume, but they are hard to make and not something most people want to wear for long. The fellowship looked at the alternative: leaving the performer free, and tracking their movement with a camera.</p>
+        <p>Google's MediaPipe had made this possible with a single webcam, but it was difficult to build into other projects, which kept it out of reach for many artists. So Tom made mediapipe2osc, which sent MediaPipe's hand tracking to other software as OSC, and released it as open source in 2021.</p>
+        <figure class="leadimg">
+          <img src="/images/projects/webcam-pose-to-osc/mediapipe2osc.jpg" alt="Two windows side by side. On the left, Tom Mitchell holds up a hand, with dots drawn on its joints. On the right, a Max patch draws the same hand as a pattern of grey dots.">
+          <figcaption>The first version, mediapipe2osc, sending the shape of a hand to Max.</figcaption>
+        </figure>
+        <p style="margin-top:24px">WebcamPoseToOsc is its successor, rebuilt as an app of its own with support from our <a href="/projects/outside-in/">Outside Interactions</a> project. It adds the body, the face and gestures, and is simpler to build. It can send the same messages as mediapipe2osc, so older patches should keep working.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <h2>Gallery</h2>
+      <!-- Thumbnails (-t.jpg, 480px square) open the full image in a lightbox (gallery.js).
+           The /projects/ page copies this list (data-preview="gallery"). -->
+      <ul class="gallery" data-preview="gallery">
+        <li><a href="/images/projects/webcam-pose-to-osc/app.jpg" data-caption="Tracking both hands, the body and the face of Tom Mitchell."><img src="/images/projects/webcam-pose-to-osc/app-t.jpg" alt="The app's window, showing Tom Mitchell with both hands raised and mouth wide open, with lines and dots drawn over the hands, face and shoulders." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/fists.jpg" data-caption="The app recognises gestures, such as a closed fist."><img src="/images/projects/webcam-pose-to-osc/fists-t.jpg" alt="The app's window, showing Tom Mitchell with both fists raised. The right one is labelled Closed Fist." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/arms.jpg" data-caption="Body tracking follows the shoulders, elbows and wrists."><img src="/images/projects/webcam-pose-to-osc/arms-t.jpg" alt="The app's window, showing Tom Mitchell with both arms bent and hands in the air, with lines joining the shoulders, elbows and wrists." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/max.jpg" data-caption="The Max example, which draws the hands, body and face, and includes a theremin played with a fingertip."><img src="/images/projects/webcam-pose-to-osc/max-t.jpg" alt="A Max patch. On the left, a panel draws two raised hands, a face and shoulders as dots and lines. On the right, connected boxes turn the data into a theremin, gesture buttons and face expression values." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/processing.jpg" data-caption="The Processing example, drawing the hands, body and face, with a measure of the smile in the corner."><img src="/images/projects/webcam-pose-to-osc/processing-t.jpg" alt="On a black background, dots and lines draw two raised hands in blue and orange, a pair of shoulders in green and a face in pink dots." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/hand-points.jpg" data-caption="The 21 points tracked on each hand. Image: Google MediaPipe (Apache 2.0)."><img src="/images/projects/webcam-pose-to-osc/hand-points-t.jpg" alt="Diagram of a hand as 21 numbered red dots joined by green lines, from the wrist to each fingertip." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/body-points.jpg" data-caption="The 33 points tracked on the body. Image: Google MediaPipe (Apache 2.0)."><img src="/images/projects/webcam-pose-to-osc/body-points-t.jpg" alt="Diagram of a standing figure as 33 numbered dots joined by lines, from the face to the feet." loading="lazy"></a></li>
+        <li><a href="/images/projects/webcam-pose-to-osc/mediapipe2osc.jpg" data-caption="The first version, mediapipe2osc, sending the shape of a hand to Max."><img src="/images/projects/webcam-pose-to-osc/mediapipe2osc-t.jpg" alt="Two windows side by side. On the left, Tom Mitchell holds up a hand, with dots drawn on its joints. On the right, a Max patch draws the same hand as a pattern of grey dots." loading="lazy"></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="team" class="blush">
+    <div class="wrap">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+          <filter id="ink" color-interpolation-filters="sRGB">
+            <feColorMatrix type="saturate" values="0"/>
+            <feComponentTransfer>
+              <feFuncR type="table" tableValues="0 0.05 0.1 0.15 0.2 0.25 0.3 0.33 0.36 0.39 0.42 0.45 0.48 0.5 0.52 0.54 0.56 0.58 0.6 1"/>
+              <feFuncG type="table" tableValues="0 0.05 0.1 0.15 0.2 0.25 0.3 0.33 0.36 0.39 0.42 0.45 0.48 0.5 0.52 0.54 0.56 0.58 0.6 1"/>
+              <feFuncB type="table" tableValues="0 0.05 0.1 0.15 0.2 0.25 0.3 0.33 0.36 0.39 0.42 0.45 0.48 0.5 0.52 0.54 0.56 0.58 0.6 1"/>
+            </feComponentTransfer>
+          </filter>
+        </svg>
+      <div class="credits">
+        <div>
+          <h2>Team</h2>
+          <ul class="teamlist">
+            <li><a href="/people/#tom-mitchell">Tom Mitchell</a><span class="role">Fellow and developer, UWE Bristol</span></li>
+          </ul>
+          <h2><em>Gulf</em></h2>
+          <ul class="teamlist">
+            <li><a href="https://www.rylangleave.com/">Rylan Gleave</a><span class="role">Composer</span></li>
+            <li><a href="https://www.zubinkanga.com/">Zubin Kanga</a><span class="role">Pianist, Royal Holloway, University of London</span></li>
+          </ul>
+          <h2>Supported by</h2>
+          <ul>
+            <li><a href="https://www.cyborgsoloists.com/"><span class="clogo"><img class="pale" src="/images/partners/cyborg-soloists.png" alt=""></span>Cyborg Soloists</a></li>
+            <li><a href="https://mimugloves.com/"><span class="clogo"><img src="/images/partners/mimu.png" alt=""></span>MiMU</a></li>
+            <li><a href="https://www.uwe.ac.uk/"><span class="clogo"><img src="/images/partners/uwe.png" alt=""></span>UWE Bristol</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Funders</h2>
+          <ul>
+            <li><a href="https://www.ukri.org/councils/ahrc/"><span class="clogo"><img src="/images/partners/ahrc.png" alt=""></span>Arts and Humanities Research Council</a><span class="grant">Creative Industries Clusters Programme</span></li>
+            <li><a href="https://bristolbathcreative.org/"><span class="clogo"><img src="/images/partners/bbcrd.png" alt=""></span>Bristol+Bath Creative R+D</a><span class="grant">Expanded Performance fellowship, which led to mediapipe2osc</span></li>
+            <li><a href="https://www.ukri.org/what-we-do/developing-people-and-skills/future-leaders-fellowships/"><span class="clogo"><img src="/images/partners/ukri.jpeg" alt=""></span>UKRI Future Leaders Fellowship</a><span class="grant">Grant MR/X036103/1, for WebcamPoseToOsc</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Find out more</h2>
+          <ul class="morelinks">
+            <li><a href="https://github.com/tommymitch/WebcamPoseToOsc">WebcamPoseToOsc</a> (GitHub), with instructions and the full list of messages</li>
+            <li><a href="https://bristolbathcreative.org/article/mediapipe-to-osc-camera-based-motion-tracking-for-expanded-performance">Camera-based motion tracking for expanded performance</a>, Tom's article from the fellowship</li>
+            <li><a href="https://github.com/tommymitch/mediapipe2osc">mediapipe2osc</a> (GitHub), the first version</li>
+            <li><a href="https://github.com/google-ai-edge/mediapipe">MediaPipe</a> (GitHub), the Google tracking models the app uses</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Publications</h2>
+      <!-- Filled from the publications page: every paper tagged data-proj="webcam-pose-to-osc" -->
+      <div class="projpubs" data-from="/publications/" data-pick="list" data-items=".srow" data-match='[data-proj~="webcam-pose-to-osc"]' data-drop=".shead, .more-btn, .ell" data-reveal=".more" data-keep-headings>
+        <p>See the papers from this project on the <a href="/publications/">publications page</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+</body>
+</html>
